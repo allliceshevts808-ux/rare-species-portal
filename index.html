@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Редкие виды животных — информационный портал</title>
+  <meta name="description" content="Информационный портал о редких видах животных на основе Красного списка МСОП: каталог, категории угрозы, тенденции численности.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Редкие виды</a>
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+      <nav class="nav" data-menu aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="species.html">Каталог видов</a></li>
+          <li class="nav__item"><a class="nav__link" href="categories.html">Категории угрозы</a></li>
+          <li class="nav__item"><a class="nav__link" href="trends.html">Тенденции</a></li>
+          <li class="nav__item"><a class="nav__link" href="help.html">Как помочь</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран: заголовок, лид, фото, число видов и доля под угрозой [данные] -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title" data-aos="fade-up">Редкие виды животных под угрозой исчезновения</h1>
+          <p class="hero__lead" data-aos="fade-up" data-aos-delay="100">
+            Портал показывает, сколько видов охватывает Красный список МСОП и какая их доля
+            находится под угрозой, помогает искать виды и понимать шкалу категорий.
+          </p>
+          <div class="hero__metrics" data-aos="fade-up" data-aos-delay="200">
+            <p class="metric">Видов животных в наборе: <strong data-metric="animalTotal">—</strong></p>
+            <p class="metric">Из них под угрозой (CR, EN, VU): <strong data-metric="threatenedTotal">—</strong></p>
+            <p class="metric">Доля под угрозой: <strong data-metric="threatenedShare">—</strong></p>
+          </div>
+        </div>
+        <figure class="hero__figure" data-aos="fade-up" data-aos-delay="200">
+          <img class="hero__photo"
+               src="images/species/gorilla-beringei.webp"
+               srcset="images/species/gorilla-beringei-400.webp 400w, images/species/gorilla-beringei.webp 800w"
+               sizes="(min-width: 1280px) 560px, (min-width: 768px) 46vw, 92vw"
+               width="960" height="677" loading="lazy"
+               alt="Фотография: Восточная горилла (Gorilla beringei)">
+          <figcaption class="photo-credit">Фото: Charles J. Sharp · CC BY-SA 4.0 · <a class="photo-credit__link" href="https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg" target="_blank" rel="noopener">источник</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Три показателя: CR, EN, VU [данные] -->
+    <section class="indicators">
+      <div class="container">
+        <h2 class="section-title">Три критические категории</h2>
+        <p>Три показателя ниже показывают, сколько оценённых видов животных относится к каждой из угрожаемых категорий Красного списка: CR, EN и VU. Вместе они образуют группу, которую портал называет редкими видами. Числа взяты из сводки по всем подходящим записям набора, а не только из каталога, поэтому они намного больше, чем число видов в выборке. Подробнее о том, что означает каждый код, можно прочитать на странице категорий угрозы.</p>
+        <ul class="indicators__list">
+          <li class="indicator indicator--cr">На грани исчезновения (CR): <strong data-metric="catCR">—</strong></li>
+          <li class="indicator indicator--en">Под угрозой исчезновения (EN): <strong data-metric="catEN">—</strong></li>
+          <li class="indicator indicator--vu">Уязвимые (VU): <strong data-metric="catVU">—</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Что такое Красный список (авторский текст ~100-120 слов) -->
+    <section class="about-red-list">
+      <div class="container about-red-list__inner">
+        <div class="about-red-list__text">
+          <h2 class="section-title">Что такое Красный список</h2>
+        <p>Красный список МСОП — это глобальный реестр состояния биологического разнообразия, который ведёт Международный союз охраны природы. Каждый вид оценивают по строгим, повторяемым критериям: численность и скорость её сокращения, площадь и фрагментация ареала, структура популяций. По итогам оценки вид относят к одной из категорий — от «вызывающих наименьшие опасения» до «исчезнувших». Список постоянно обновляется и служит главным ориентиром для природоохранных решений и законодательства.</p>
+        <p>Важно понимать, что «редкий» и «под угрозой исчезновения» — не одно и то же. Вид может быть малочисленным, но стабильным, либо широко распространённым, но быстро сокращающимся. Именно поэтому МСОП оценивает не редкость саму по себе, а риск исчезновения в ближайшем будущем. Портал опирается на открытый снапшот этого набора и показывает, сколько видов охвачено и какая их доля находится под угрозой.</p>
+        </div>
+        <div class="about-red-list__media">
+          <figure class="figure">
+            <img class="figure__img"
+                 src="images/species/grus-americana.webp"
+                 srcset="images/species/grus-americana-400.webp 400w, images/species/grus-americana.webp 800w"
+                 sizes="(min-width: 1280px) 420px, (min-width: 768px) 40vw, 92vw"
+                 width="960" height="720" loading="lazy"
+                 alt="Фотография: Американский журавль (Grus americana)">
+            <figcaption class="figure__caption">Американский журавль (<i class="latin" lang="la">Grus americana</i>)</figcaption>
+            <p class="photo-credit">Фото: Vicpeters · CC BY 4.0 · <a class="photo-credit__link" href="https://commons.wikimedia.org/wiki/File:Whooping_Crane_diorama_at_American_Museum_of_Natural_History.jpg" target="_blank" rel="noopener">источник</a></p>
+          </figure>
+          <figure class="figure">
+            <img class="figure__img" src="images/ui/iucn-scale.svg" width="960" height="130" loading="lazy"
+                 alt="Авторская схема шкалы категорий Красного списка МСОП">
+            <figcaption class="figure__caption">Авторская схема шкалы категорий МСОП: у каждой категории свой код и цвет.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Три карточки видов из выборки [данные] -->
+    <section class="featured">
+      <div class="container">
+        <h2 class="section-title">Виды из выборки</h2>
+        <div class="featured__grid" data-featured></div>
+      </div>
+    </section>
+
+    <!-- 5. Вопросы и ответы «Что значит «редкий вид»» -->
+    <section class="faq">
+      <div class="container">
+        <h2 class="section-title">Что значит «редкий вид»</h2>
+        <p><strong>Что значит «редкий вид»?</strong> Так называют вид с малой численностью или узким ареалом. Редкость не всегда означает угрозу исчезновения, но часто делает вид уязвимым к изменениям среды, болезням и случайным событиям.</p>
+        <p><strong>Чем «редкий» отличается от «под угрозой исчезновения»?</strong> «Под угрозой» — это оценка риска по критериям МСОП. Вид может быть редким, но стабильным (например, эндемик с устойчивой популяцией), или многочисленным, но быстро сокращающимся. Категория угрозы отражает риск, а не только численность.</p>
+        <p><strong>Почему это важно?</strong> Понимание разницы помогает не путать информационный интерес к виду с реальной необходимостью охраны и правильно расставлять приоритеты в защите природы.</p>
+      </div>
+    </section>
+
+    <!-- 6. Призыв перейти к каталогу -->
+    <section class="cta">
+      <div class="container">
+        <h2 class="section-title">Посмотрите каталог видов</h2>
+        <p><a class="button" href="species.html">Перейти к каталогу видов</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Источник данных: <a class="footer__link" href="https://datahub.io/core/threatened-species">Красный список МСОП (IUCN Red List)</a>, снапшот 2024-11-03.</p>
+      <p>Портал носит информационный характер и не заменяет официальные источники МСОП.</p>
+      <p>© <span data-year></span> Учебный проект. Лицензия MIT.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/redlist.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
