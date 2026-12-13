@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 130" role="img" aria-label="Схема шкалы категорий Красного списка МСОП">
+  <title>Схема шкалы категорий МСОП</title>
+  <text x="2" y="18" font-family="'Open Sans', Arial, sans-serif" font-size="16" fill="#243e36">Категории Красного списка МСОП — от вымерших к недостаточно данным</text>
+  <g font-family="'Open Sans', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle">
+    <rect x="2" y="30" width="115" height="76" rx="8" fill="#1a1a1a"/>
+    <text x="59.5" y="77" fill="#ffffff">EX</text>
+    <rect x="122" y="30" width="115" height="76" rx="8" fill="#542344"/>
+    <text x="179.5" y="77" fill="#ffffff">EW</text>
+    <rect x="242" y="30" width="115" height="76" rx="8" fill="#b3261e"/>
+    <text x="299.5" y="77" fill="#ffffff">CR</text>
+    <rect x="362" y="30" width="115" height="76" rx="8" fill="#e4572e"/>
+    <text x="419.5" y="77" fill="#ffffff">EN</text>
+    <rect x="482" y="30" width="115" height="76" rx="8" fill="#d9a441"/>
+    <text x="539.5" y="77" fill="#243e36">VU</text>
+    <rect x="602" y="30" width="115" height="76" rx="8" fill="#7ca982"/>
+    <text x="659.5" y="77" fill="#243e36">NT</text>
+    <rect x="722" y="30" width="115" height="76" rx="8" fill="#4f7a5b"/>
+    <text x="779.5" y="77" fill="#ffffff">LC</text>
+    <rect x="842" y="30" width="115" height="76" rx="8" fill="#9aa0a6"/>
+    <text x="899.5" y="77" fill="#243e36">DD</text>
+  </g>
+  <text x="2" y="126" font-family="'Open Sans', Arial, sans-serif" font-size="14" fill="#5c6b5f">Цвет и код каждой категории одинаковы на всех страницах сайта.</text>
+</svg>

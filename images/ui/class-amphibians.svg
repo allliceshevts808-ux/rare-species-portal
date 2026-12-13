@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Иллюстрация: амфибии">
+  <title>Амфибии</title>
+  <circle cx="48" cy="48" r="46" fill="#7ca982" opacity="0.12"/>
+  <g fill="#243e36">
+    <ellipse cx="48" cy="54" rx="27" ry="24"/>
+    <circle cx="34" cy="32" r="11"/>
+    <circle cx="62" cy="32" r="11"/>
+  </g>
+  <circle cx="34" cy="31" r="5.5" fill="#f6f4ee"/>
+  <circle cx="62" cy="31" r="5.5" fill="#f6f4ee"/>
+  <circle cx="34" cy="31" r="2.6" fill="#243e36"/>
+  <circle cx="62" cy="31" r="2.6" fill="#243e36"/>
+  <path d="M33 62 Q48 74 63 62" fill="none" stroke="#f6f4ee" stroke-width="3" stroke-linecap="round"/>
+</svg>

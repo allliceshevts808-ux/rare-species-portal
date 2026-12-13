@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Заглушка фотографии вида">
+  <rect width="800" height="600" fill="#e2e0d6"/>
+  <rect x="0" y="0" width="800" height="600" fill="none" stroke="#7ca982" stroke-width="4" stroke-dasharray="16 12"/>
+  <g fill="#243e36">
+    <circle cx="270" cy="250" r="46"/>
+    <circle cx="330" cy="210" r="30"/>
+    <circle cx="330" cy="290" r="30"/>
+    <path d="M150 430 q150 -120 300 0 q-30 40 -80 20 q-60 -30 -140 0 q-50 20 -80 -20 z"/>
+  </g>
+  <text x="400" y="530" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#243e36">Фото вида — заглушка</text>
+  <text x="400" y="566" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#5c6b5f">images/species/&lt;id&gt;.webp</text>
+</svg>
