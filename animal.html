@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка вида — информационный портал</title>
+  <meta name="description" content="Карточка редкого вида: фотография, названия, категория угрозы, класс, отряд, тенденция численности и страны обитания.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Редкие виды</a>
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+      <nav class="nav" data-menu aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="species.html">Каталог видов</a></li>
+          <li class="nav__item"><a class="nav__link" href="categories.html">Категории угрозы</a></li>
+          <li class="nav__item"><a class="nav__link" href="trends.html">Тенденции</a></li>
+          <li class="nav__item"><a class="nav__link" href="help.html">Как помочь</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран: фото, русское и научное название, категория [данные] -->
+    <section class="animal-hero" data-animal-hero>
+      <div class="container">
+        <div class="animal-hero__grid">
+          <figure class="animal-hero__media">
+            <img class="animal-hero__photo" data-animal-photo src="images/ui/placeholder-species.svg" alt="Иллюстрация-заглушка вида" width="640" height="480">
+            <figcaption class="animal-hero__credit" data-animal-credit></figcaption>
+          </figure>
+          <div class="animal-hero__body">
+            <h1 class="animal-hero__title" data-animal-name>Загрузка карточки вида…</h1>
+            <p class="animal-hero__latin"><i class="latin" lang="la" data-animal-latin></i></p>
+            <p class="animal-hero__category" data-animal-category></p>
+            <p class="animal-hero__help"><button class="button button--link" type="button" data-open-category data-animal-category-help>Что означает эта категория?</button></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Характеристики вида [данные] -->
+    <section class="animal-facts">
+      <div class="container">
+        <h2 class="section-title">Характеристики вида</h2>
+        <p>Раздел собирает основные сведения о виде. Класс и отряд показывают его место в классификации животных, тенденция численности — направление изменений, а страны обитания — где вид встречается в природе. Точные координаты и места обитания редких видов на портале не публикуются: достаточно стран и регионов. Если по какому-то полю данных нет, вместо значения выводится «нет данных». Кнопки с пояснениями рядом с категорией и тенденцией открывают окна, где объясняется, как читать эти значения.</p>
+        <dl class="facts" data-animal-facts></dl>
+      </div>
+    </section>
+
+    <!-- 3. Пояснение по шаблону и выводы по данным вида -->
+    <section class="animal-note">
+      <div class="container">
+        <h2 class="section-title">Пояснение и выводы</h2>
+        <p>Карточка вида собирается по единому шаблону из открытых данных Красного списка МСОП. В первом блоке — фотография, русское и научное название и категория угрозы. Ниже перечислены класс, отряд, семейство, тенденция численности и страны обитания. Научное название даётся курсивом с пометкой языка <code>lang="la"</code> — так принято в биологической литературе. Тенденция показывает, сокращается численность вида, стабильна она или растёт, по оценке МСОП. Блок «Похожие виды» предлагает родственные или близкие по статусу виды из каталога, а кнопка «В избранное» сохраняет карточку в браузере.</p>
+        <p>Вывод: карточка показывает вид в контексте — насколько он редок, как меняется его численность и где он обитает. Такое сочетание помогает увидеть, что за каждой категорией стоит конкретная история, а не абстрактная цифра. Данные носят информационный характер и не заменяют официальные записи МСОП.</p>
+        <p>Источники карточки — открытые данные Красного списка МСОП, поэтому её стоит читать как справку, а не как оценку положения вида в конкретной стране. Категория и тенденция отражают глобальную оценку и обновляются нечасто; в отдельных регионах ситуация может заметно отличаться. Систематика и названия приведены по последней доступной версии списка, а у фотографии указаны автор и лицензия. Каждое поле заполняется скриптом из единого набора данных, поэтому один и тот же шаблон одинаково выглядит для всех видов. Если данных по виду недостаточно, вместо значения выводится «нет данных» — так портал честно показывает пробелы, а не заполняет их догадками.</p>
+      </div>
+    </section>
+
+    <!-- 4. Похожие виды [данные] -->
+    <section class="similar">
+      <div class="container">
+        <h2 class="section-title">Похожие виды</h2>
+        <p>Сначала предлагаются виды того же класса животных, а если их оказывается мало, к ним добавляются виды той же категории угрозы. Сравнивая такие карточки, можно увидеть, чем различается положение близких видов и как по-разному выглядят категории внутри одной группы.</p>
+        <div class="similar__grid" data-similar></div>
+      </div>
+    </section>
+
+    <!-- 5. Кнопка «В избранное» и ссылка на «Как помочь» -->
+    <section class="animal-actions">
+      <div class="container">
+        <button class="button" type="button" data-favorite-toggle>В избранное</button>
+        <p><a class="link" href="help.html">Как помочь редким видам</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Источник данных: <a class="footer__link" href="https://datahub.io/core/threatened-species">Красный список МСОП (IUCN Red List)</a>, снапшот 2024-11-03.</p>
+      <p>Портал носит информационный характер и не заменяет официальные источники МСОП.</p>
+      <p>© <span data-year></span> Учебный проект. Лицензия MIT.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/redlist.js"></script>
+  <script src="js/animal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

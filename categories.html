@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Категории угрозы МСОП — информационный портал</title>
+  <meta name="description" content="Шкала категорий Красного списка МСОП: сколько видов относится к каждой категории и как категории распределяются по классам животных.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Редкие виды</a>
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+      <nav class="nav" data-menu aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="species.html">Каталог видов</a></li>
+          <li class="nav__item"><a class="nav__link" href="categories.html">Категории угрозы</a></li>
+          <li class="nav__item"><a class="nav__link" href="trends.html">Тенденции</a></li>
+          <li class="nav__item"><a class="nav__link" href="help.html">Как помочь</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран: история Красного списка (~100 слов), иллюстрация -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title" data-aos="fade-up">Категории угрозы МСОП</h1>
+        <p class="page-hero__lead" data-aos="fade-up" data-aos-delay="100">
+          Шкала МСОП объясняет, насколько близко вид к исчезновению.
+        </p>
+        <p>Идея Красного списка родилась в середине XX века, когда стало ясно, что многие виды исчезают быстрее, чем их успевают изучать. Первый перечень МСОП выпустил в 1964 году, и с тех пор он превратился из простого списка названий в подробную систему оценок. Ключевой шаг — разработка в 1994 году количественных критериев и их уточнение в 2001 году. С тех пор оценка опирается на объективные показатели: численность, темпы сокращения, площадь ареала. Категории стали единым языком, понятным учёным и общественности во всём мире. Сегодня в Красном списке оценены животные, растения и грибы, а его данные используют при подготовке природоохранных стратегий в разных странах.</p>
+        <div class="page-hero__media">
+          <figure class="figure">
+            <img class="figure__img" src="images/ui/iucn-scale.svg" width="960" height="130" loading="lazy"
+                 alt="Авторская схема шкалы категорий Красного списка МСОП">
+            <figcaption class="figure__caption">Авторская схема шкалы категорий МСОП: цвет и код каждой категории едины на всех страницах сайта.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img class="figure__img"
+                 src="images/species/pongo-abelii.webp"
+                 srcset="images/species/pongo-abelii-400.webp 400w, images/species/pongo-abelii.webp 800w"
+                 sizes="(min-width: 1280px) 380px, (min-width: 768px) 34vw, 92vw"
+                 width="960" height="720" loading="lazy"
+                 alt="Фотография: Суматранский орангутан (Pongo abelii)">
+            <figcaption class="figure__caption">Суматранский орангутан (<i class="latin" lang="la">Pongo abelii</i>) — один из редких видов набора.</figcaption>
+            <p class="photo-credit">Фото: Calistemon · CC BY-SA 4.0 · <a class="photo-credit__link" href="https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_February_2023_10.jpg" target="_blank" rel="noopener">источник</a></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Шкала категорий МСОП с числом видов [данные] -->
+    <section class="scale-section">
+      <div class="container">
+        <h2 class="section-title">Шкала категорий</h2>
+        <p>Категории идут от самой тяжёлой, EX, до наименее тревожной, LC, а отдельно стоит DD: для таких видов данных недостаточно, чтобы оценить риск исчезновения. Рядом с каждой категорией показано число оценённых животных, а кнопка с вопросительным знаком открывает расшифровку и объясняет, по каким критериям присваивается категория. Код и цвет категории одинаковы на всех страницах портала, поэтому по ним легко ориентироваться.</p>
+        <ul class="scale" data-scale></ul>
+      </div>
+    </section>
+
+    <!-- 3. Диаграмма «категории по классам животных» и вывод [данные] -->
+    <section class="chart-section">
+      <div class="container">
+        <h2 class="section-title">Категории по классам животных</h2>
+        <div class="chart-wrap" data-chart-wrap>
+          <canvas data-chart="categoriesByClass" height="360"></canvas>
+        </div>
+        <p class="chart-caption" data-chart-caption="categoriesByClass"></p>
+      </div>
+    </section>
+
+    <!-- 4. Калькулятор индекса риска региона [данные] -->
+    <section class="calculator-section">
+      <div class="container">
+        <h2 class="section-title">Калькулятор: индекс риска региона</h2>
+        <p class="calculator-section__lead">Индекс риска показывает, насколько тяжёлым в среднем оказывается положение видов в выборке: чем он выше, тем больше видов с самым высоким риском исчезновения. Выберите страну или регион, и числа видов подставятся из каталога портала. Их можно изменить вручную и посмотреть, как меняется результат.</p>
+        <p class="calculator-section__lead">Индекс риска = Σ(вес категории × число видов категории) / общее число видов. Веса: CR — 4, EN — 3, VU — 2, NT — 1. Расчёт идёт только по видам каталога, а не по всем видам региона, поэтому это учебная иллюстрация, а не оценка состояния природы.</p>
+        <form class="calculator" data-calculator novalidate>
+          <div class="calculator__inputs">
+            <div class="calculator__field">
+              <label class="calculator__label" for="calc-region">Страна или регион</label>
+              <select class="calculator__control" id="calc-region" data-calc-region></select>
+            </div>
+            <fieldset class="calculator__fieldset">
+              <legend class="calculator__legend">Число видов по категориям</legend>
+              <div class="calculator__field">
+                <label class="calculator__label" for="calc-cr">CR — на грани полного исчезновения (вес 4)</label>
+                <input class="calculator__control" id="calc-cr" type="number" min="0" step="1" inputmode="numeric" value="0" data-calc-input="CR">
+              </div>
+              <div class="calculator__field">
+                <label class="calculator__label" for="calc-en">EN — под угрозой исчезновения (вес 3)</label>
+                <input class="calculator__control" id="calc-en" type="number" min="0" step="1" inputmode="numeric" value="0" data-calc-input="EN">
+              </div>
+              <div class="calculator__field">
+                <label class="calculator__label" for="calc-vu">VU — уязвимые (вес 2)</label>
+                <input class="calculator__control" id="calc-vu" type="number" min="0" step="1" inputmode="numeric" value="0" data-calc-input="VU">
+              </div>
+              <div class="calculator__field">
+                <label class="calculator__label" for="calc-nt">NT — близкие к уязвимому положению (вес 1)</label>
+                <input class="calculator__control" id="calc-nt" type="number" min="0" step="1" inputmode="numeric" value="0" data-calc-input="NT">
+              </div>
+            </fieldset>
+          </div>
+          <div class="calculator__result" data-calc-result role="status" aria-live="polite">Загрузка данных…</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. Врезка «Почему оценены не все виды» (50-70 слов) -->
+    <section class="note">
+      <div class="container">
+        <h2 class="section-title">Почему оценены не все виды</h2>
+        <p>Оценка вида — трудоёмкая работа: нужны полевые данные, учёты и анализ ареала. К 2024 году МСОП оценил более 160 тысяч видов, но это лишь малая часть известного разнообразия. Для многих групп, особенно насекомых и беспозвоночных, не хватает специалистов и данных. Поэтому у части видов категория — «недостаточно данных» (DD): это не благополучный статус, а признание неопределённости.</p>
+        <p>Оценка относится к виду в целом, а не к отдельной стране или заповеднику.</p>
+      </div>
+    </section>
+
+    <!-- 6. Призыв перейти к тенденциям -->
+    <section class="cta">
+      <div class="container">
+        <h2 class="section-title">Как меняется численность видов?</h2>
+        <p><a class="button" href="trends.html">Перейти к тенденциям</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Источник данных: <a class="footer__link" href="https://datahub.io/core/threatened-species">Красный список МСОП (IUCN Red List)</a>, снапшот 2024-11-03.</p>
+      <p>Портал носит информационный характер и не заменяет официальные источники МСОП.</p>
+      <p>© <span data-year></span> Учебный проект. Лицензия MIT.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/redlist.js"></script>
+  <script src="js/categories.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

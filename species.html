@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог редких видов — информационный портал</title>
+  <meta name="description" content="Каталог редких видов животных с поиском, фильтрами по классу, категории угрозы и тенденции численности, сортировкой и пагинацией.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Редкие виды</a>
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+      <nav class="nav" data-menu aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="species.html">Каталог видов</a></li>
+          <li class="nav__item"><a class="nav__link" href="categories.html">Категории угрозы</a></li>
+          <li class="nav__item"><a class="nav__link" href="trends.html">Тенденции</a></li>
+          <li class="nav__item"><a class="nav__link" href="help.html">Как помочь</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран: заголовок, лид, поле поиска -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title" data-aos="fade-up">Каталог редких видов</h1>
+        <p class="page-hero__lead" data-aos="fade-up" data-aos-delay="100">
+          Поиск по русскому и научному названию, фильтры и сортировка помогают найти нужный вид.
+        </p>
+        <form class="search" role="search" data-search-form>
+          <label class="visually-hidden" for="species-search">Поиск вида по названию</label>
+          <input class="search__input" id="species-search" name="q" type="search" placeholder="Например: тигр или Panthera" data-search-input>
+        </form>
+      </div>
+    </section>
+
+    <!-- 1а. Авторский текст: как устроен каталог -->
+    <section class="method-section">
+      <div class="container">
+        <h2 class="section-title">Как устроен каталог</h2>
+        <p>Каталог собирает 55 редких видов из категорий CR, EN и VU — тех, чьё положение Красный список МСОП оценивает как наиболее тревожное. Выборка не случайна: в неё вошли заметные виды разных классов животных и разных регионов мира. Поле поиска принимает и русское, и научное название. Панель фильтров позволяет оставить виды одного класса, одной категории угрозы или одной тенденции численности, а сортировка упорядочивает список по названию, по остроте категории или по классу животного. Результаты выводятся небольшими страницами, чтобы список оставался обозримым.</p>
+        <p>Карточку любого вида можно открыть целиком, а заинтересовавшие виды — до десяти — сохранить в «Избранное»: этот список хранится прямо в браузере и не требует регистрации. Цифры в каталоге — это срез одного снапшота Красного списка, а не текущее состояние природы: после очередной переоценки категория вида может измениться. Поэтому каталог стоит воспринимать как наглядную выборку данных, а не как замену официальным страницам МСОП.</p>
+      </div>
+    </section>
+
+    <!-- 1б. Классы животных: собственные иллюстрации-схемы -->
+    <section class="classes">
+      <div class="container">
+        <h2 class="section-title">Классы животных в каталоге</h2>
+        <div class="classes__grid">
+          <div class="classes__item">
+            <img class="classes__icon" src="images/ui/class-mammals.svg" width="72" height="72" loading="lazy" alt="Иллюстрация: млекопитающие">
+            <span class="classes__name">Млекопитающие</span>
+            <span class="classes__latin"><i class="latin" lang="la">Mammalia</i></span>
+          </div>
+          <div class="classes__item">
+            <img class="classes__icon" src="images/ui/class-birds.svg" width="72" height="72" loading="lazy" alt="Иллюстрация: птицы">
+            <span class="classes__name">Птицы</span>
+            <span class="classes__latin"><i class="latin" lang="la">Aves</i></span>
+          </div>
+          <div class="classes__item">
+            <img class="classes__icon" src="images/ui/class-reptiles.svg" width="72" height="72" loading="lazy" alt="Иллюстрация: рептилии">
+            <span class="classes__name">Рептилии</span>
+            <span class="classes__latin"><i class="latin" lang="la">Reptilia</i></span>
+          </div>
+          <div class="classes__item">
+            <img class="classes__icon" src="images/ui/class-amphibians.svg" width="72" height="72" loading="lazy" alt="Иллюстрация: амфибии">
+            <span class="classes__name">Амфибии</span>
+            <span class="classes__latin"><i class="latin" lang="la">Amphibia</i></span>
+          </div>
+          <div class="classes__item">
+            <img class="classes__icon" src="images/ui/class-fish.svg" width="72" height="72" loading="lazy" alt="Иллюстрация: рыбы">
+            <span class="classes__name">Рыбы</span>
+            <span class="classes__latin"><i class="latin" lang="la">Pisces</i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Панель фильтров: класс, категория, тенденция; сортировка -->
+    <section class="filters">
+      <div class="container">
+        <h2 class="section-title">Фильтры и сортировка</h2>
+        <p>Фильтры работают вместе: выберите класс, затем категорию угрозы, и в каталоге останутся только подходящие виды. Поиск в верхней части страницы понимает русские и научные названия, а сортировка меняет порядок карточек: по названию, по остроте категории или по классу. Чтобы сбросить условие, верните в списке значение «Все». Если по запросу ничего не нашлось, ослабьте условия или проверьте написание названия. На узком экране панель сворачивается в кнопку, рядом с которой показано число выбранных условий.</p>
+        <button class="filters__toggle" type="button" aria-expanded="false" aria-controls="filters-panel" data-filters-toggle hidden>
+          <span data-filters-toggle-text>Показать фильтры</span>
+          <span class="filters__count" data-filters-count hidden></span>
+        </button>
+        <div class="filters__panel" id="filters-panel" data-filters></div>
+      </div>
+    </section>
+
+    <!-- 3. Сетка карточек видов [данные] -->
+    <section class="catalog">
+      <div class="container">
+        <h2 class="section-title">Найденные виды</h2>
+        <p class="catalog__status" data-catalog-status role="status" aria-live="polite"></p>
+        <div class="catalog__grid" data-catalog></div>
+        <p class="catalog__empty" data-catalog-empty hidden>По вашему запросу ничего не найдено.</p>
+      </div>
+    </section>
+
+    <!-- 4. Врезка «Как читать категории угрозы» (50-70 слов) -->
+    <section class="note">
+      <div class="container">
+        <h2 class="section-title">Как читать категории угрозы</h2>
+        <p>Коды категорий появляются в каталоге рядом с каждым видом. Красная отметка CR и оранжевая EN означают максимальный риск исчезновения, жёлтая VU — высокий, зелёная LC — минимальный. Чем ближе вид к верхней части шкалы, тем срочнее нужны меры защиты. Обозначения взяты из Красного списка МСОП и едины для всех стран.</p>
+        <p><button class="button button--link" type="button" data-open-category>Расшифровка всех категорий</button></p>
+      </div>
+    </section>
+
+    <!-- 5. Пагинация -->
+    <section class="pagination-section">
+      <div class="container">
+        <nav class="pagination" data-pagination aria-label="Постраничная навигация"></nav>
+      </div>
+    </section>
+
+    <!-- 6. Избранные виды (до 10, хранятся в localStorage) -->
+    <section class="favorites">
+      <div class="container">
+        <h2 class="section-title">Избранные виды</h2>
+        <p class="favorites__hint" data-favorites-hint>Вы ещё не добавили виды в избранное. Откройте карточку вида и нажмите «В избранное» — здесь появится список до 10 видов.</p>
+        <ul class="favorites__list" data-favorites></ul>
+      </div>
+    </section>
+
+    <!-- 7. Переход к следующему разделу -->
+    <section class="cta">
+      <div class="container">
+        <h2 class="section-title">Что означает каждая категория?</h2>
+        <p><a class="button" href="categories.html">Перейти к категориям угрозы</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Источник данных: <a class="footer__link" href="https://datahub.io/core/threatened-species">Красный список МСОП (IUCN Red List)</a>, снапшот 2024-11-03.</p>
+      <p>Портал носит информационный характер и не заменяет официальные источники МСОП.</p>
+      <p>© <span data-year></span> Учебный проект. Лицензия MIT.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/redlist.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/filters-toggle.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
