@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "source": "IUCN Red List (отобранные виды каталога)",
+    "dataset": "https://datahub.io/core/threatened-species",
+    "snapshot": "2024-11-03",
+    "generatedAt": "2026-12-06T08:12:47.094Z",
+    "note": "Тенденция численности в наборе отсутствует и курируется по видам каталога. Доля считается среди видов с известной тенденцией."
+  },
+  "overall": {
+    "decreasing": 45,
+    "stable": 1,
+    "increasing": 6,
+    "unknown": 3,
+    "total": 55,
+    "known": 52
+  },
+  "byClass": [
+    {
+      "code": "MAMMALIA",
+      "ru": "Млекопитающие",
+      "decreasing": 9,
+      "stable": 0,
+      "increasing": 1,
+      "unknown": 1,
+      "total": 11
+    },
+    {
+      "code": "AVES",
+      "ru": "Птицы",
+      "decreasing": 8,
+      "stable": 0,
+      "increasing": 3,
+      "unknown": 0,
+      "total": 11
+    },
+    {
+      "code": "REPTILIA",
+      "ru": "Рептилии",
+      "decreasing": 9,
+      "stable": 0,
+      "increasing": 1,
+      "unknown": 1,
+      "total": 11
+    },
+    {
+      "code": "AMPHIBIA",
+      "ru": "Амфибии",
+      "decreasing": 9,
+      "stable": 1,
+      "increasing": 1,
+      "unknown": 0,
+      "total": 11
+    },
+    {
+      "code": "FISH",
+      "ru": "Рыбы",
+      "decreasing": 10,
+      "stable": 0,
+      "increasing": 0,
+      "unknown": 1,
+      "total": 11
+    }
+  ]
+}

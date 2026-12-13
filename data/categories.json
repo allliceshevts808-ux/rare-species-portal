@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "source": "IUCN Red List",
+    "dataset": "https://datahub.io/core/threatened-species",
+    "snapshot": "2024-11-03",
+    "generatedAt": "2026-12-06T08:12:46.769Z",
+    "note": "Сводки посчитаны по всем видам животных в наборе (уровень вида). МСОП оценил лишь часть известных видов, поэтому цифры описывают оценённые виды, а не всю природу."
+  },
+  "animalSpeciesTotal": 83233,
+  "threatened": {
+    "CR": 3213,
+    "EN": 5593,
+    "VU": 5526,
+    "total": 14332,
+    "share": 0.1722
+  },
+  "scale": [
+    {
+      "code": "EX",
+      "ru": "Вымершие",
+      "weight": 0,
+      "count": 347
+    },
+    {
+      "code": "EW",
+      "ru": "Вымершие в дикой природе",
+      "weight": 0,
+      "count": 12
+    },
+    {
+      "code": "CR",
+      "ru": "Находящиеся на грани полного исчезновения",
+      "weight": 4,
+      "count": 3213
+    },
+    {
+      "code": "EN",
+      "ru": "Находящиеся под угрозой исчезновения",
+      "weight": 3,
+      "count": 5593
+    },
+    {
+      "code": "VU",
+      "ru": "Уязвимые",
+      "weight": 2,
+      "count": 5526
+    },
+    {
+      "code": "NT",
+      "ru": "Близкие к уязвимому положению",
+      "weight": 1,
+      "count": 4378
+    },
+    {
+      "code": "LC",
+      "ru": "Вызывающие наименьшие опасения",
+      "weight": 0,
+      "count": 49342
+    },
+    {
+      "code": "DD",
+      "ru": "Недостаточно данных",
+      "weight": 0,
+      "count": 14812
+    },
+    {
+      "code": "LR/nt",
+      "ru": "Низкий риск (устаревшая)",
+      "weight": 0,
+      "count": 5
+    },
+    {
+      "code": "LR/cd",
+      "ru": "Низкий риск, зависит от охраны (устаревшая)",
+      "weight": 0,
+      "count": 0
+    },
+    {
+      "code": "LR/lc",
+      "ru": "Низкий риск (устаревшая)",
+      "weight": 0,
+      "count": 5
+    }
+  ],
+  "byClass": [
+    {
+      "code": "MAMMALIA",
+      "ru": "Млекопитающие",
+      "total": 2393,
+      "EX": 25,
+      "EW": 0,
+      "CR": 94,
+      "EN": 187,
+      "VU": 201,
+      "NT": 125,
+      "LC": 1333,
+      "DD": 428,
+      "LR/nt": 0,
+      "LR/cd": 0,
+      "LR/lc": 0
+    },
+    {
+      "code": "REPTILIA",
+      "ru": "Рептилии",
+      "total": 9881,
+      "EX": 13,
+      "EW": 1,
+      "CR": 340,
+      "EN": 703,
+      "VU": 546,
+      "NT": 519,
+      "LC": 6275,
+      "DD": 1479,
+      "LR/nt": 1,
+      "LR/cd": 0,
+      "LR/lc": 4
+    },
+    {
+      "code": "AMPHIBIA",
+      "ru": "Амфибии",
+      "total": 7790,
+      "EX": 28,
+      "EW": 2,
+      "CR": 756,
+      "EN": 1210,
+      "VU": 779,
+      "NT": 425,
+      "LC": 3694,
+      "DD": 896,
+      "LR/nt": 0,
+      "LR/cd": 0,
+      "LR/lc": 0
+    },
+    {
+      "code": "FISH",
+      "ru": "Рыбы",
+      "total": 27084,
+      "EX": 41,
+      "EW": 2,
+      "CR": 676,
+      "EN": 1229,
+      "VU": 1500,
+      "NT": 898,
+      "LC": 17625,
+      "DD": 5111,
+      "LR/nt": 2,
+      "LR/cd": 0,
+      "LR/lc": 0
+    },
+    {
+      "code": "AVES",
+      "ru": "Птицы",
+      "total": 11195,
+      "EX": 164,
+      "EW": 5,
+      "CR": 223,
+      "EN": 395,
+      "VU": 693,
+      "NT": 935,
+      "LC": 8742,
+      "DD": 38,
+      "LR/nt": 0,
+      "LR/cd": 0,
+      "LR/lc": 0
+    }
+  ],
+  "byClassCategory": [
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "EX",
+      "count": 25
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "CR",
+      "count": 94
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "EN",
+      "count": 187
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "VU",
+      "count": 201
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "NT",
+      "count": 125
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "LC",
+      "count": 1333
+    },
+    {
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "category": "DD",
+      "count": 428
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "EX",
+      "count": 13
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "EW",
+      "count": 1
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "CR",
+      "count": 340
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "EN",
+      "count": 703
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "VU",
+      "count": 546
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "NT",
+      "count": 519
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "LC",
+      "count": 6275
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "DD",
+      "count": 1479
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "LR/nt",
+      "count": 1
+    },
+    {
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "category": "LR/lc",
+      "count": 4
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "EX",
+      "count": 28
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "EW",
+      "count": 2
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "CR",
+      "count": 756
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "EN",
+      "count": 1210
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "VU",
+      "count": 779
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "NT",
+      "count": 425
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "LC",
+      "count": 3694
+    },
+    {
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "category": "DD",
+      "count": 896
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "EX",
+      "count": 41
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "EW",
+      "count": 2
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "CR",
+      "count": 676
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "EN",
+      "count": 1229
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "VU",
+      "count": 1500
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "NT",
+      "count": 898
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "LC",
+      "count": 17625
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "DD",
+      "count": 5111
+    },
+    {
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "category": "LR/nt",
+      "count": 2
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "EX",
+      "count": 164
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "EW",
+      "count": 5
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "CR",
+      "count": 223
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "EN",
+      "count": 395
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "VU",
+      "count": 693
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "NT",
+      "count": 935
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "LC",
+      "count": 8742
+    },
+    {
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "category": "DD",
+      "count": 38
+    }
+  ]
+}

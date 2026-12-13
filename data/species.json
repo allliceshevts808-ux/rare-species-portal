@@ -1,0 +1,1658 @@
+{
+  "meta": {
+    "source": "IUCN Red List",
+    "dataset": "https://datahub.io/core/threatened-species",
+    "snapshot": "2024-11-03",
+    "generatedAt": "2026-12-06T08:12:47.093Z",
+    "rule": "В каталог отобраны заметные виды из категорий CR, EN и VU: не менее 10 на каждый раздел (млекопитающие, птицы, рептилии, амфибии, рыбы). В выборку чаще попадают известные виды, поэтому она не является случайной.",
+    "count": 55,
+    "photosUpdatedAt": "2026-12-10T12:53:38.758Z",
+    "photosConvertedAt": "2026-12-10T14:24:12.446Z"
+  },
+  "species": [
+    {
+      "id": "physeter-macrocephalus",
+      "scientific_name": "Physeter macrocephalus",
+      "ru_name": "Кашалот",
+      "common_name": "Sperm Whale",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "ARTIODACTYLA",
+      "order_ru": "Парнокопытные",
+      "family": "PHYSETERIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "unknown",
+      "trend_ru": "неизвестно",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/physeter-macrocephalus.webp",
+        "alt": "Фотография: Кашалот (Physeter macrocephalus)",
+        "author": "Marion & Christoph Aistleitner",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:6(3)_Sperm_whale_(Physeter_macrocephalus).JPG",
+        "status": "commons",
+        "fileSmall": "images/species/physeter-macrocephalus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "bradypus-pygmaeus",
+      "scientific_name": "Bradypus pygmaeus",
+      "ru_name": "Карликовый трёхпалый ленивец",
+      "common_name": "Pygmy Three-toed Sloth",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "PILOSA",
+      "order_ru": "Неполнозубые",
+      "family": "BRADYPODIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Панама"
+      ],
+      "photo": {
+        "file": "images/species/bradypus-pygmaeus.webp",
+        "alt": "Фотография: Карликовый трёхпалый ленивец (Bradypus pygmaeus)",
+        "author": "Lider Sucre",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Perezoso_La_Mochila.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/bradypus-pygmaeus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "gorilla-beringei",
+      "scientific_name": "Gorilla beringei",
+      "ru_name": "Восточная горилла",
+      "common_name": "Eastern Gorilla",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "PRIMATES",
+      "order_ru": "Приматы",
+      "family": "HOMINIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "ДР Конго",
+        "Уганда",
+        "Руанда"
+      ],
+      "photo": {
+        "file": "images/species/gorilla-beringei.webp",
+        "alt": "Фотография: Восточная горилла (Gorilla beringei)",
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/gorilla-beringei-400.webp",
+        "width": 960,
+        "height": 677
+      }
+    },
+    {
+      "id": "pongo-abelii",
+      "scientific_name": "Pongo abelii",
+      "ru_name": "Суматранский орангутан",
+      "common_name": "Sumatran Orangutan",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "PRIMATES",
+      "order_ru": "Приматы",
+      "family": "HOMINIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Индонезия"
+      ],
+      "photo": {
+        "file": "images/species/pongo-abelii.webp",
+        "alt": "Фотография: Суматранский орангутан (Pongo abelii)",
+        "author": "Calistemon",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_October_2024_18.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/pongo-abelii-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "loxodonta-africana",
+      "scientific_name": "Loxodonta africana",
+      "ru_name": "Африканский саванный слон",
+      "common_name": "African Savanna Elephant",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "PROBOSCIDEA",
+      "order_ru": "Хоботные",
+      "family": "ELEPHANTIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Кения",
+        "Танзания",
+        "ЮАР",
+        "Ботсвана"
+      ],
+      "photo": {
+        "file": "images/species/loxodonta-africana.webp",
+        "alt": "Фотография: Африканский саванный слон (Loxodonta africana)",
+        "author": "(Hans Hillewaert)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loxodonta_africana_crossing_the_Zambesi.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/loxodonta-africana-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "equus-ferus",
+      "scientific_name": "Equus ferus",
+      "ru_name": "Лошадь Пржевальского",
+      "common_name": "Przewalski's Horse",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "PERISSODACTYLA",
+      "order_ru": "Непарнокопытные",
+      "family": "EQUIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "Монголия",
+        "Китай",
+        "Казахстан"
+      ],
+      "photo": {
+        "file": "images/species/equus-ferus.webp",
+        "alt": "Фотография: Лошадь Пржевальского (Equus ferus)",
+        "author": "Marko Randjic",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wild_Horse_at_Kamari%C5%A1te_Peak_02.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/equus-ferus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "pusa-caspica",
+      "scientific_name": "Pusa caspica",
+      "ru_name": "Каспийский тюлень",
+      "common_name": "Caspian Seal",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "CARNIVORA",
+      "order_ru": "Хищные",
+      "family": "PHOCIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Россия",
+        "Казахстан",
+        "Азербайджан",
+        "Иран",
+        "Туркменистан"
+      ],
+      "photo": {
+        "file": "images/species/pusa-caspica.webp",
+        "alt": "Фотография: Каспийский тюлень (Pusa caspica)",
+        "author": "Andrey Butko",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D1%8E%D0%BB%D0%B5%D0%BD%D1%8C.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/pusa-caspica-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "eubalaena-glacialis",
+      "scientific_name": "Eubalaena glacialis",
+      "ru_name": "Северный гладкий кит",
+      "common_name": "North Atlantic Right Whale",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "ARTIODACTYLA",
+      "order_ru": "Парнокопытные",
+      "family": "BALAENIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "США",
+        "Канада"
+      ],
+      "photo": {
+        "file": "images/species/eubalaena-glacialis.webp",
+        "alt": "Фотография: Северный гладкий кит (Eubalaena glacialis)",
+        "author": "James St. John",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eubalaena_glacialis_(North_Atlantic_right_whale)_8_(30986323271).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/eubalaena-glacialis-400.webp",
+        "width": 960,
+        "height": 761
+      }
+    },
+    {
+      "id": "sousa-chinensis",
+      "scientific_name": "Sousa chinensis",
+      "ru_name": "Китайский речной дельфин",
+      "common_name": "Indo-Pacific Humpback Dolphin",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "ARTIODACTYLA",
+      "order_ru": "Парнокопытные",
+      "family": "DELPHINIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай",
+        "Гонконг",
+        "Тайвань"
+      ],
+      "photo": {
+        "file": "images/species/sousa-chinensis.webp",
+        "alt": "Фотография: Китайский речной дельфин (Sousa chinensis)",
+        "author": "Leonard Reback",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_white_dolphin.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/sousa-chinensis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "platanista-gangetica",
+      "scientific_name": "Platanista gangetica",
+      "ru_name": "Гангский дельфин",
+      "common_name": "Ganges River Dolphin",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "ARTIODACTYLA",
+      "order_ru": "Парнокопытные",
+      "family": "PLATANISTIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Индия",
+        "Непал",
+        "Бангладеш",
+        "Пакистан"
+      ],
+      "photo": {
+        "file": "images/species/platanista-gangetica.webp",
+        "alt": "Фотография: Гангский дельфин (Platanista gangetica)",
+        "author": "Anant.wildlife",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ganges_River_Dolphin_sighted_in_Koshi_Barrage_(cropped).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/platanista-gangetica-400.webp",
+        "width": 960,
+        "height": 791
+      }
+    },
+    {
+      "id": "neophocaena-asiaeorientalis",
+      "scientific_name": "Neophocaena asiaeorientalis",
+      "ru_name": "Восточная беспёрая морская свинья",
+      "common_name": "Narrow-ridged Finless Porpoise",
+      "class": "MAMMALIA",
+      "class_ru": "Млекопитающие",
+      "order": "ARTIODACTYLA",
+      "order_ru": "Парнокопытные",
+      "family": "PHOCOENIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай",
+        "Япония",
+        "Корея"
+      ],
+      "photo": {
+        "file": "images/species/neophocaena-asiaeorientalis.webp",
+        "alt": "Фотография: Восточная беспёрая морская свинья (Neophocaena asiaeorientalis)",
+        "author": "Yohkawa",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yangtze_River_Snammer_01.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/neophocaena-asiaeorientalis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "grus-japonensis",
+      "scientific_name": "Grus japonensis",
+      "ru_name": "Японский журавль",
+      "common_name": "Red-crowned Crane",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "GRUIFORMES",
+      "order_ru": "Журавлеобразные",
+      "family": "GRUIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай",
+        "Россия",
+        "Япония",
+        "КНДР"
+      ],
+      "photo": {
+        "file": "images/species/grus-japonensis.webp",
+        "alt": "Фотография: Японский журавль (Grus japonensis)",
+        "author": "Tzuhsun Hsu from Taipei, Taiwan",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_Kushiro_1.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/grus-japonensis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "grus-americana",
+      "scientific_name": "Grus americana",
+      "ru_name": "Американский журавль",
+      "common_name": "Whooping Crane",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "GRUIFORMES",
+      "order_ru": "Журавлеобразные",
+      "family": "GRUIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "США",
+        "Канада"
+      ],
+      "photo": {
+        "file": "images/species/grus-americana.webp",
+        "alt": "Фотография: Американский журавль (Grus americana)",
+        "author": "gary_leavens",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grus_americana_(Whooping_Crane)_04.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/grus-americana-400.webp",
+        "width": 960,
+        "height": 591
+      }
+    },
+    {
+      "id": "gymnogyps-californianus",
+      "scientific_name": "Gymnogyps californianus",
+      "ru_name": "Калифорнийский кондор",
+      "common_name": "California Condor",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "CATHARTIFORMES",
+      "order_ru": "Американские грифы",
+      "family": "CATHARTIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "США",
+        "Мексика"
+      ],
+      "photo": {
+        "file": "images/species/gymnogyps-californianus.webp",
+        "alt": "Фотография: Калифорнийский кондор (Gymnogyps californianus)",
+        "author": "USFWS Pacific Southwest Region",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:AC%E2%80%934_California_condor.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/gymnogyps-californianus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "vultur-gryphus",
+      "scientific_name": "Vultur gryphus",
+      "ru_name": "Андский кондор",
+      "common_name": "Andean Condor",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "CATHARTIFORMES",
+      "order_ru": "Американские грифы",
+      "family": "CATHARTIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Перу",
+        "Чили",
+        "Аргентина"
+      ],
+      "photo": {
+        "file": "images/species/vultur-gryphus.webp",
+        "alt": "Фотография: Андский кондор (Vultur gryphus)",
+        "author": "Jose David Niño Velasquez",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B3ndor_andino_(Vultur_gryphus).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/vultur-gryphus-400.webp",
+        "width": 960,
+        "height": 717
+      }
+    },
+    {
+      "id": "spheniscus-demersus",
+      "scientific_name": "Spheniscus demersus",
+      "ru_name": "Очковый пингвин",
+      "common_name": "African Penguin",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "SPHENISCIFORMES",
+      "order_ru": "Пингвинообразные",
+      "family": "SPHENISCIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "ЮАР",
+        "Намибия"
+      ],
+      "photo": {
+        "file": "images/species/spheniscus-demersus.webp",
+        "alt": "Фотография: Очковый пингвин (Spheniscus demersus)",
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(P1050570)_(cropped).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/spheniscus-demersus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "ara-glaucogularis",
+      "scientific_name": "Ara glaucogularis",
+      "ru_name": "Синегорлый ара",
+      "common_name": "Blue-throated Macaw",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "PSITTACIFORMES",
+      "order_ru": "Попугаеобразные",
+      "family": "PSITTACIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Боливия"
+      ],
+      "photo": {
+        "file": "images/species/ara-glaucogularis.webp",
+        "alt": "Фотография: Синегорлый ара (Ara glaucogularis)",
+        "author": "Purple Slog",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue-throated_Macaw_(Ara_glaucogularis)_perching.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/ara-glaucogularis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "anodorhynchus-hyacinthinus",
+      "scientific_name": "Anodorhynchus hyacinthinus",
+      "ru_name": "Гиацинтовый ара",
+      "common_name": "Hyacinth Macaw",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "PSITTACIFORMES",
+      "order_ru": "Попугаеобразные",
+      "family": "PSITTACIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Бразилия",
+        "Боливия",
+        "Парагвай"
+      ],
+      "photo": {
+        "file": "images/species/anodorhynchus-hyacinthinus.webp",
+        "alt": "Фотография: Гиацинтовый ара (Anodorhynchus hyacinthinus)",
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyacinth_macaw_(Anodorhynchus_hyacinthinus)_in_flight.JPG",
+        "status": "commons",
+        "fileSmall": "images/species/anodorhynchus-hyacinthinus-400.webp",
+        "width": 960,
+        "height": 728
+      }
+    },
+    {
+      "id": "strigops-habroptilus",
+      "scientific_name": "Strigops habroptilus",
+      "ru_name": "Какапо",
+      "common_name": "Kakapo",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "PSITTACIFORMES",
+      "order_ru": "Попугаеобразные",
+      "family": "STRIGOPIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "Новая Зеландия"
+      ],
+      "photo": {
+        "file": "images/species/strigops-habroptilus.webp",
+        "alt": "Фотография: Какапо (Strigops habroptilus)",
+        "author": "Emőke Dénes",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ma_-_Strigops_habroptilus_-_6.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/strigops-habroptilus-400.webp",
+        "width": 960,
+        "height": 640
+      }
+    },
+    {
+      "id": "otis-tarda",
+      "scientific_name": "Otis tarda",
+      "ru_name": "Дрофа",
+      "common_name": "Great Bustard",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "OTIDIFORMES",
+      "order_ru": "Дрофообразные",
+      "family": "OTIDIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Россия",
+        "Испания",
+        "Казахстан"
+      ],
+      "photo": {
+        "file": "images/species/otis-tarda.webp",
+        "alt": "Фотография: Дрофа (Otis tarda)",
+        "author": "Luiz Lapa from Oeiras, Portugal",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abetarda-comum,_macho,_Great_Bustard,_male_(54479193911).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/otis-tarda-400.webp",
+        "width": 960,
+        "height": 640
+      }
+    },
+    {
+      "id": "balearica-regulorum",
+      "scientific_name": "Balearica regulorum",
+      "ru_name": "Восточный венценосный журавль",
+      "common_name": "Grey Crowned Crane",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "GRUIFORMES",
+      "order_ru": "Журавлеобразные",
+      "family": "GRUIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Танзания",
+        "Уганда",
+        "Кения"
+      ],
+      "photo": {
+        "file": "images/species/balearica-regulorum.webp",
+        "alt": "Фотография: Восточный венценосный журавль (Balearica regulorum)",
+        "author": "Carlos Valenzuela",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Balearica_regulorum,20180902_p2.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/balearica-regulorum-400.webp",
+        "width": 960,
+        "height": 735
+      }
+    },
+    {
+      "id": "falco-cherrug",
+      "scientific_name": "Falco cherrug",
+      "ru_name": "Балобан",
+      "common_name": "Saker Falcon",
+      "class": "AVES",
+      "class_ru": "Птицы",
+      "order": "FALCONIFORMES",
+      "order_ru": "Соколообразные",
+      "family": "FALCONIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Казахстан",
+        "Россия",
+        "Монголия"
+      ],
+      "photo": {
+        "file": "images/species/falco-cherrug.webp",
+        "alt": "Фотография: Балобан (Falco cherrug)",
+        "author": "Gzen92",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Faucon_sacr%C3%A9_(Falco_cherrug)_-_t%C3%AAte.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/falco-cherrug-400.webp",
+        "width": 960,
+        "height": 804
+      }
+    },
+    {
+      "id": "gopherus-agassizii",
+      "scientific_name": "Gopherus agassizii",
+      "ru_name": "Пустынный западный гофер",
+      "common_name": "Mojave Desert Tortoise",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "TESTUDINIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "США",
+        "Мексика"
+      ],
+      "photo": {
+        "file": "images/species/gopherus-agassizii.webp",
+        "alt": "Фотография: Пустынный западный гофер (Gopherus agassizii)",
+        "author": "Tigerhawkvok",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gopherus_agassizii.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/gopherus-agassizii-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "chelonoidis-phantasticus",
+      "scientific_name": "Chelonoidis phantasticus",
+      "ru_name": "Фернандинская гигантская черепаха",
+      "common_name": "Fernandina Giant Tortoise",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "TESTUDINIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "unknown",
+      "trend_ru": "неизвестно",
+      "countries": [
+        "Эквадор (Галапагосы)"
+      ],
+      "photo": {
+        "file": "images/species/chelonoidis-phantasticus.webp",
+        "alt": "Фотография: Фернандинская гигантская черепаха (Chelonoidis phantasticus)",
+        "author": "John Van Denburgh",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Chelonoidis_nigra_phantastica.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/chelonoidis-phantasticus-400.webp",
+        "width": 1793,
+        "height": 1381
+      }
+    },
+    {
+      "id": "cyclura-lewisi",
+      "scientific_name": "Cyclura lewisi",
+      "ru_name": "Голубая игуана",
+      "common_name": "Grand Cayman Blue Iguana",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "SQUAMATA",
+      "order_ru": "Чешуйчатые",
+      "family": "IGUANIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "Каймановы острова"
+      ],
+      "photo": {
+        "file": "images/species/cyclura-lewisi.webp",
+        "alt": "Фотография: Голубая игуана (Cyclura lewisi)",
+        "author": "Bloopityboop",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Iguana_(Cyclura_lewisi).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/cyclura-lewisi-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "ctenosaura-bakeri",
+      "scientific_name": "Ctenosaura bakeri",
+      "ru_name": "Игуана Бейкера",
+      "common_name": "Utila Spiny-tailed Iguana",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "SQUAMATA",
+      "order_ru": "Чешуйчатые",
+      "family": "IGUANIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Гондурас"
+      ],
+      "photo": {
+        "file": "images/species/ctenosaura-bakeri.webp",
+        "alt": "Фотография: Игуана Бейкера (Ctenosaura bakeri)",
+        "author": "Magalhães",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ctenosaura_bakeri.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/ctenosaura-bakeri-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "rafetus-swinhoei",
+      "scientific_name": "Rafetus swinhoei",
+      "ru_name": "Свиноносая черепаха",
+      "common_name": "Yangtze Giant Softshell Turtle",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "TRIONYCHIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай",
+        "Вьетнам"
+      ],
+      "photo": {
+        "file": "images/species/rafetus-swinhoei.webp",
+        "alt": "Фотография: Свиноносая черепаха (Rafetus swinhoei)",
+        "author": "Casablanca1911 at Vietnamese Wikipedia",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:NNU_R%C3%B9a_%C4%90%E1%BB%81nng%E1%BB%8DcS%C6%A1n.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/rafetus-swinhoei-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "python-bivittatus",
+      "scientific_name": "Python bivittatus",
+      "ru_name": "Тёмный тигровый питон",
+      "common_name": "Burmese Python",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "SQUAMATA",
+      "order_ru": "Чешуйчатые",
+      "family": "PYTHONIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Юго-Восточная Азия"
+      ],
+      "photo": {
+        "file": "images/species/python-bivittatus.webp",
+        "alt": "Фотография: Тёмный тигровый питон (Python bivittatus)",
+        "author": "Danleo~commonswiki",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Burmese_Python_02.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/python-bivittatus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "conolophus-marthae",
+      "scientific_name": "Conolophus marthae",
+      "ru_name": "Розовая игуана",
+      "common_name": "Galápagos Pink Land Iguana",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "SQUAMATA",
+      "order_ru": "Чешуйчатые",
+      "family": "IGUANIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Эквадор (Галапагосы)"
+      ],
+      "photo": {
+        "file": "images/species/conolophus-marthae.webp",
+        "alt": "Фотография: Розовая игуана (Conolophus marthae)",
+        "author": "ZOOVANCHO180",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Foto_de_Iguana_terrestre_rosada_(Conolophus_marthae).png",
+        "status": "commons",
+        "fileSmall": "images/species/conolophus-marthae-400.webp",
+        "width": 716,
+        "height": 574
+      }
+    },
+    {
+      "id": "brachylophus-fasciatus",
+      "scientific_name": "Brachylophus fasciatus",
+      "ru_name": "Полосатая фиджийская игуана",
+      "common_name": "Lau Banded Iguana",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "SQUAMATA",
+      "order_ru": "Чешуйчатые",
+      "family": "IGUANIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Фиджи",
+        "Тонга"
+      ],
+      "photo": {
+        "file": "images/species/brachylophus-fasciatus.webp",
+        "alt": "Фотография: Полосатая фиджийская игуана (Brachylophus fasciatus)",
+        "author": "Robert F. Tobler",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fiji_banded_iguana_in_Vienna_Zoo_on_2013-05-12.png",
+        "status": "commons",
+        "fileSmall": "images/species/brachylophus-fasciatus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "cuora-trifasciata",
+      "scientific_name": "Cuora trifasciata",
+      "ru_name": "Трёхполосная черепаха",
+      "common_name": "Chinese Three-striped Box Turtle",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "GEOEMYDIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай",
+        "Вьетнам"
+      ],
+      "photo": {
+        "file": "images/species/cuora-trifasciata.webp",
+        "alt": "Фотография: Трёхполосная черепаха (Cuora trifasciata)",
+        "author": "Torsten Blanck",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuora_trifasciata.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/cuora-trifasciata-400.webp",
+        "width": 500,
+        "height": 313
+      }
+    },
+    {
+      "id": "heosemys-depressa",
+      "scientific_name": "Heosemys depressa",
+      "ru_name": "Араканская черепаха",
+      "common_name": "Arakan Forest Turtle",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "GEOEMYDIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мьянма"
+      ],
+      "photo": {
+        "file": "images/species/heosemys-depressa.webp",
+        "alt": "Фотография: Араканская черепаха (Heosemys depressa)",
+        "author": "Philbert Charles Berjeau",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Heosemys_depressa.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/heosemys-depressa-400.webp",
+        "width": 960,
+        "height": 664
+      }
+    },
+    {
+      "id": "cuora-galbinifrons",
+      "scientific_name": "Cuora galbinifrons",
+      "ru_name": "Индокитайская коробчатая черепаха",
+      "common_name": "Indochinese Box Turtle",
+      "class": "REPTILIA",
+      "class_ru": "Рептилии",
+      "order": "TESTUDINES",
+      "order_ru": "Черепахи",
+      "family": "GEOEMYDIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Вьетнам",
+        "Китай",
+        "Лаос"
+      ],
+      "photo": {
+        "file": "images/species/cuora-galbinifrons.webp",
+        "alt": "Фотография: Индокитайская коробчатая черепаха (Cuora galbinifrons)",
+        "author": "Matěj Baťha",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%BDelva_%C5%BEluto%C4%8Del%C3%A1_7327.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/cuora-galbinifrons-400.webp",
+        "width": 960,
+        "height": 640
+      }
+    },
+    {
+      "id": "andrias-davidianus",
+      "scientific_name": "Andrias davidianus",
+      "ru_name": "Китайская исполинская саламандра",
+      "common_name": "Chinese Giant Salamander",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "CAUDATA",
+      "order_ru": "Хвостатые",
+      "family": "CRYPTOBRANCHIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Китай"
+      ],
+      "photo": {
+        "file": "images/species/andrias-davidianus.webp",
+        "alt": "Фотография: Китайская исполинская саламандра (Andrias davidianus)",
+        "author": "Pito22",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A._davidianus_enclosure.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/andrias-davidianus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "atelopus-zeteki",
+      "scientific_name": "Atelopus zeteki",
+      "ru_name": "Панамская ателопа",
+      "common_name": "Cerro Campana Stubfoot Toad",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "BUFONIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Панама"
+      ],
+      "photo": {
+        "file": "images/species/atelopus-zeteki.webp",
+        "alt": "Фотография: Панамская ателопа (Atelopus zeteki)",
+        "author": "Bloopityboop",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atelopus_zeteki_VA2.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/atelopus-zeteki-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "atelopus-varius",
+      "scientific_name": "Atelopus varius",
+      "ru_name": "Пёстрая ателопа",
+      "common_name": "Variable Harlequin Frog",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "BUFONIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Коста-Рика",
+        "Панама"
+      ],
+      "photo": {
+        "file": "images/species/atelopus-varius.webp",
+        "alt": "Фотография: Пёстрая ателопа (Atelopus varius)",
+        "author": "brian.gratwicke",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Female_Atelopus_varius_exploring_her_new_home.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/atelopus-varius-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "mantella-cowanii",
+      "scientific_name": "Mantella cowanii",
+      "ru_name": "Мантелла Кована",
+      "common_name": "Cowan's Mantella",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "MANTELLIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мадагаскар"
+      ],
+      "photo": {
+        "file": "images/species/mantella-cowanii.webp",
+        "alt": "Фотография: Мантелла Кована (Mantella cowanii)",
+        "author": "Franco Andreone",
+        "license": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mantella_cowanii02a.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/mantella-cowanii-400.webp",
+        "width": 701,
+        "height": 467
+      }
+    },
+    {
+      "id": "phyllobates-terribilis",
+      "scientific_name": "Phyllobates terribilis",
+      "ru_name": "Ужасный листолаз",
+      "common_name": "Golden Poison Frog",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "DENDROBATIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "stable",
+      "trend_ru": "стабильна",
+      "countries": [
+        "Колумбия"
+      ],
+      "photo": {
+        "file": "images/species/phyllobates-terribilis.webp",
+        "alt": "Фотография: Ужасный листолаз (Phyllobates terribilis)",
+        "author": "Fungus Guy",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_poison_frog_(Phyllobates_terribilis),_Entomica_3.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/phyllobates-terribilis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "telmatobius-culeus",
+      "scientific_name": "Telmatobius culeus",
+      "ru_name": "Титикакский свистун",
+      "common_name": "Titicaca Water Frog",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "TELMATOBIIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Перу",
+        "Боливия"
+      ],
+      "photo": {
+        "file": "images/species/telmatobius-culeus.webp",
+        "alt": "Фотография: Титикакский свистун (Telmatobius culeus)",
+        "author": "Bloopityboop",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Telmatobius_culeus_VA.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/telmatobius-culeus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "xenopus-longipes",
+      "scientific_name": "Xenopus longipes",
+      "ru_name": "Длиннопалая шпорцевая лягушка",
+      "common_name": "Lake Oku Clawed Frog",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "PIPIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Камерун"
+      ],
+      "photo": {
+        "file": "images/species/xenopus-longipes.webp",
+        "alt": "Фотография: Длиннопалая шпорцевая лягушка (Xenopus longipes)",
+        "author": "Václav Gvoždík",
+        "license": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Xenopus_longipes06.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/xenopus-longipes-400.webp",
+        "width": 667,
+        "height": 500
+      }
+    },
+    {
+      "id": "neurergus-kaiseri",
+      "scientific_name": "Neurergus kaiseri",
+      "ru_name": "Луристанский тритон",
+      "common_name": "Luristan Newt",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "CAUDATA",
+      "order_ru": "Хвостатые",
+      "family": "SALAMANDRIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "increasing",
+      "trend_ru": "растёт",
+      "countries": [
+        "Иран"
+      ],
+      "photo": {
+        "file": "images/species/neurergus-kaiseri.webp",
+        "alt": "Фотография: Луристанский тритон (Neurergus kaiseri)",
+        "author": "Fiver, der Hellseher",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zagrosmolch_(Tiergarten_N%C3%BCrnberg).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/neurergus-kaiseri-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "salamandra-salamandra",
+      "scientific_name": "Salamandra salamandra",
+      "ru_name": "Огненная саламандра",
+      "common_name": "Common Fire Salamander",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "CAUDATA",
+      "order_ru": "Хвостатые",
+      "family": "SALAMANDRIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Европа",
+        "Ближний Восток"
+      ],
+      "photo": {
+        "file": "images/species/salamandra-salamandra.webp",
+        "alt": "Фотография: Огненная саламандра (Salamandra salamandra)",
+        "author": "Bouke ten Cate",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_salamander_-_Salamandra_salamandra_salamandra.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/salamandra-salamandra-400.webp",
+        "width": 960,
+        "height": 557
+      }
+    },
+    {
+      "id": "lithobates-sevosus",
+      "scientific_name": "Lithobates sevosus",
+      "ru_name": "Тёмная гоферова лягушка",
+      "common_name": "Dusky Gopher Frog",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "RANIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "США"
+      ],
+      "photo": {
+        "file": "images/species/lithobates-sevosus.webp",
+        "alt": "Фотография: Тёмная гоферова лягушка (Lithobates sevosus)",
+        "author": "U.S. Department of Agriculture",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dusky_Gopher_Frog-a.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/lithobates-sevosus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "mantella-milotympanum",
+      "scientific_name": "Mantella milotympanum",
+      "ru_name": "Черноухая мантелла",
+      "common_name": "Black-eared Mantella",
+      "class": "AMPHIBIA",
+      "class_ru": "Амфибии",
+      "order": "ANURA",
+      "order_ru": "Бесхвостые",
+      "family": "MANTELLIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мадагаскар"
+      ],
+      "photo": {
+        "file": "images/species/mantella-milotympanum.webp",
+        "alt": "Фотография: Черноухая мантелла (Mantella milotympanum)",
+        "author": "TimVickers",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Mantella_milotympanum.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/mantella-milotympanum-400.webp",
+        "width": 960,
+        "height": 489
+      }
+    },
+    {
+      "id": "anguilla-anguilla",
+      "scientific_name": "Anguilla anguilla",
+      "ru_name": "Европейский угорь",
+      "common_name": "European Eel",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "ANGUILLIFORMES",
+      "order_ru": "Угреобразные",
+      "family": "ANGUILLIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Европа",
+        "Северная Африка"
+      ],
+      "photo": {
+        "file": "images/species/anguilla-anguilla.webp",
+        "alt": "Фотография: Европейский угорь (Anguilla anguilla)",
+        "author": "mr_capgras",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_France_1.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/anguilla-anguilla-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "neoceratodus-forsteri",
+      "scientific_name": "Neoceratodus forsteri",
+      "ru_name": "Австралийский рогозуб",
+      "common_name": "Queensland Lungfish",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "CERATODONTIFORMES",
+      "order_ru": "Рогозубообразные",
+      "family": "NEOCERATODONTIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Австралия"
+      ],
+      "photo": {
+        "file": "images/species/neoceratodus-forsteri.webp",
+        "alt": "Фотография: Австралийский рогозуб (Neoceratodus forsteri)",
+        "author": "Aaron Gustafson",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Australian_Lungfish_(albino).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/neoceratodus-forsteri-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "latimeria-menadoensis",
+      "scientific_name": "Latimeria menadoensis",
+      "ru_name": "Сулавесский целакант",
+      "common_name": "Sulawesi Coelacanth",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "COELACANTHIFORMES",
+      "order_ru": "Целакантообразные",
+      "family": "LATIMERIIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "unknown",
+      "trend_ru": "неизвестно",
+      "countries": [
+        "Индонезия"
+      ],
+      "photo": {
+        "file": "images/species/latimeria-menadoensis.webp",
+        "alt": "Фотография: Сулавесский целакант (Latimeria menadoensis)",
+        "author": "Claudio Martino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Indonesian_coelacanth,_Expo_2015.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/latimeria-menadoensis-400.webp",
+        "width": 960,
+        "height": 540
+      }
+    },
+    {
+      "id": "betta-splendens",
+      "scientific_name": "Betta splendens",
+      "ru_name": "Бетта",
+      "common_name": "Siamese Fighting Fish",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "PERCIFORMES",
+      "order_ru": "Окунеобразные",
+      "family": "OSPHRONEMIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Таиланд",
+        "Камбоджа",
+        "Вьетнам"
+      ],
+      "photo": {
+        "file": "images/species/betta-splendens.webp",
+        "alt": "Фотография: Бетта (Betta splendens)",
+        "author": "Bernard Ladenthin",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siamese_fighting_fish_(Betta_splendens)_female_orange.JPG",
+        "status": "commons",
+        "fileSmall": "images/species/betta-splendens-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "mola-mola",
+      "scientific_name": "Mola mola",
+      "ru_name": "Обыкновенная луна-рыба",
+      "common_name": "Ocean Sunfish",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "TETRAODONTIFORMES",
+      "order_ru": "Иглобрюхообразные",
+      "family": "MOLIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/mola-mola.webp",
+        "alt": "Фотография: Обыкновенная луна-рыба (Mola mola)",
+        "author": "Nol Aders",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mola-mola-Lisboa-20051020.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/mola-mola-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "isurus-oxyrinchus",
+      "scientific_name": "Isurus oxyrinchus",
+      "ru_name": "Короткопёрая мако",
+      "common_name": "Shortfin Mako",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "LAMNIFORMES",
+      "order_ru": "Ламнообразные",
+      "family": "LAMNIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/isurus-oxyrinchus.webp",
+        "alt": "Фотография: Короткопёрая мако (Isurus oxyrinchus)",
+        "author": "Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE), F-97420 Le Port, France)",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Requin_taupe_(Isurus_oxyrinchus)_(Ifremer_00764-87575).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/isurus-oxyrinchus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "scleropages-formosus",
+      "scientific_name": "Scleropages formosus",
+      "ru_name": "Азиатская арована",
+      "common_name": "",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "OSTEOGLOSSIFORMES",
+      "order_ru": "Араванообразные",
+      "family": "OSTEOGLOSSIDAE",
+      "category": "EN",
+      "category_ru": "Находящиеся под угрозой исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Индонезия",
+        "Малайзия",
+        "Таиланд"
+      ],
+      "photo": {
+        "file": "images/species/scleropages-formosus.webp",
+        "alt": "Фотография: Азиатская арована (Scleropages formosus)",
+        "author": "Cheng-en Cheng",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scleropages_formosus_at_Taipei_Zoo_2007-07-11.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/scleropages-formosus-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "makaira-nigricans",
+      "scientific_name": "Makaira nigricans",
+      "ru_name": "Атлантический голубой марлин",
+      "common_name": "Blue Marlin",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "PERCIFORMES",
+      "order_ru": "Окунеобразные",
+      "family": "ISTIOPHORIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/makaira-nigricans.webp",
+        "alt": "Фотография: Атлантический голубой марлин (Makaira nigricans)",
+        "author": "Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE), F-97420 Le Port, France)",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Marlin_bleu_(Makaira_nigricans)_(Ifremer_00761-87302).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/makaira-nigricans-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "bolbometopon-muricatum",
+      "scientific_name": "Bolbometopon muricatum",
+      "ru_name": "Горбатый губан",
+      "common_name": "Green Humphead Parrotfish",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "PERCIFORMES",
+      "order_ru": "Окунеобразные",
+      "family": "LABRIDAE",
+      "category": "VU",
+      "category_ru": "Уязвимые",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Индо-Тихоокеанский регион"
+      ],
+      "photo": {
+        "file": "images/species/bolbometopon-muricatum.webp",
+        "alt": "Фотография: Горбатый губан (Bolbometopon muricatum)",
+        "author": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bumphead_parrotfish_(Bolbometopon_muricatum)_(49509140173).jpg",
+        "status": "commons",
+        "fileSmall": "images/species/bolbometopon-muricatum-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "sphyrna-lewini",
+      "scientific_name": "Sphyrna lewini",
+      "ru_name": "Остроголовая акула-молот",
+      "common_name": "Scalloped Hammerhead",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "CARCHARHINIFORMES",
+      "order_ru": "Кархаринообразные",
+      "family": "SPHYRNIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/sphyrna-lewini.webp",
+        "alt": "Фотография: Остроголовая акула-молот (Sphyrna lewini)",
+        "author": "Barry Peters",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg",
+        "status": "commons",
+        "fileSmall": "images/species/sphyrna-lewini-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "pristis-pristis",
+      "scientific_name": "Pristis pristis",
+      "ru_name": "Обыкновенная пила-рыба",
+      "common_name": "Largetooth Sawfish",
+      "class": "FISH",
+      "class_ru": "Рыбы",
+      "order": "RHINOPRISTIFORMES",
+      "order_ru": "Пилоносообразные",
+      "family": "PRISTIDAE",
+      "category": "CR",
+      "category_ru": "Находящиеся на грани полного исчезновения",
+      "trend": "decreasing",
+      "trend_ru": "сокращается",
+      "countries": [
+        "Мировой океан"
+      ],
+      "photo": {
+        "file": "images/species/pristis-pristis.webp",
+        "alt": "Фотография: Обыкновенная пила-рыба (Pristis pristis)",
+        "author": "Gant223",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pristis_pristis_in_maxell_Aqua_park_shinagawa,_Tokyo.png",
+        "status": "commons",
+        "fileSmall": "images/species/pristis-pristis-400.webp",
+        "width": 960,
+        "height": 720
+      }
+    }
+  ]
+}
