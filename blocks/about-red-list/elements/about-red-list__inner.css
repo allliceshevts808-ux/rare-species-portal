@@ -1,0 +1,11 @@
+.about-red-list__inner {
+  display: grid;
+  gap: var(--gap-lg);
+}
+
+@media (min-width: 768px) {
+  .about-red-list__inner {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+  }
+}

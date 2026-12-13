@@ -1,0 +1,11 @@
+.lightbox__dialog {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 960px;
+  max-height: calc(100vh - 2 * var(--gap));
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+}

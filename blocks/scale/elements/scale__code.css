@@ -1,0 +1,7 @@
+.scale__code {
+  grid-area: code;
+  min-width: 56px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+}

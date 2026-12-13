@@ -1,0 +1,10 @@
+.indicators__list {
+  display: grid;
+  gap: var(--gap);
+}
+
+@media (min-width: 768px) {
+  .indicators__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

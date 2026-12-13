@@ -1,0 +1,5 @@
+.animal-hero__credit {
+  margin-top: var(--space-8);
+  font-size: 13px;
+  color: var(--color-muted);
+}

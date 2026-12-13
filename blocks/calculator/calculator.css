@@ -1,0 +1,16 @@
+.calculator {
+  display: grid;
+  gap: var(--gap-lg);
+  margin-top: var(--gap-lg);
+  padding: var(--space-22);
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 900px) {
+  .calculator {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+    }
+}

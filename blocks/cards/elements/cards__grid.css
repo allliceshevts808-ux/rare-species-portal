@@ -1,0 +1,17 @@
+.cards__grid {
+  display: grid;
+  gap: var(--gap-lg);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .cards__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

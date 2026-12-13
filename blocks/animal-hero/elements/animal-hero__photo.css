@@ -1,0 +1,7 @@
+.animal-hero__photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: rgba(var(--rgb-secondary), 0.15);
+  border-radius: var(--radius);
+}

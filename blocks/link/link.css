@@ -1,0 +1,10 @@
+.link {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link:hover {
+  /* Тёмный оттенок основного цвета: акцентный не даёт 4,5:1 для мелкого текста */
+  color: var(--color-primary-alt);
+}

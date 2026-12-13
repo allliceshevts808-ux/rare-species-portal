@@ -1,0 +1,4 @@
+.about-red-list__media {
+  display: grid;
+  gap: var(--gap-lg);
+}

@@ -1,0 +1,16 @@
+.metric {
+  flex: 1 1 220px;
+  padding: var(--space-18) var(--space-22);
+  color: var(--color-bg);
+  background-color: rgba(var(--rgb-white), 0.08);
+  border: 1px solid rgba(var(--rgb-white), 0.16);
+  border-radius: var(--radius);
+}
+
+.metric strong {
+  display: block;
+  margin-top: var(--space-6);
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 4vw, 34px);
+  color: var(--color-white);
+}

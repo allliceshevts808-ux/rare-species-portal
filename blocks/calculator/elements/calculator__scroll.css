@@ -1,0 +1,4 @@
+.calculator__scroll {
+  margin-top: var(--gap);
+  overflow-x: auto;
+}

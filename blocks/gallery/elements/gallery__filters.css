@@ -1,0 +1,6 @@
+.gallery__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  margin-bottom: var(--gap);
+}

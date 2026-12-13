@@ -1,0 +1,8 @@
+.footer {
+  margin-top: var(--gap-lg);
+  padding: var(--gap-lg) 0;
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  font-size: 14px;
+  color: var(--color-muted);
+}

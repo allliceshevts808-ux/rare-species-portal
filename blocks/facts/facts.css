@@ -1,0 +1,23 @@
+.facts {
+  display: grid;
+  gap: var(--gap);
+}
+
+.facts dt {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.facts dd {
+  margin: 0;
+  font-size: 16px;
+}
+
+@media (min-width: 768px) {
+  .facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,4 @@
+.modal__text {
+  margin-top: var(--gap);
+  line-height: 1.6;
+}

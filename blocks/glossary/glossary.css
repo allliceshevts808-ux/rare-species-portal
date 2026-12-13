@@ -1,0 +1,15 @@
+.glossary {
+  display: grid;
+  gap: var(--gap);
+}
+
+.glossary dt {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.glossary dd {
+  margin: var(--space-4) 0 0;
+  color: var(--color-muted);
+}

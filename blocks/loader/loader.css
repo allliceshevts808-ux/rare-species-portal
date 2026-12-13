@@ -1,0 +1,21 @@
+.loader {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  max-width: calc(100% - 2 * var(--gap));
+  padding: var(--space-12) var(--space-20);
+  font-size: 15px;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  transform: translateX(-50%);
+}
+
+.loader[hidden] {
+  display: none;
+}

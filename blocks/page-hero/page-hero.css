@@ -1,0 +1,5 @@
+.page-hero {
+  padding-block: var(--section-py);
+  background-color: rgba(var(--rgb-secondary), 0.12);
+  border-bottom: 1px solid var(--color-border);
+}

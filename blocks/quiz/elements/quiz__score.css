@@ -1,0 +1,8 @@
+.quiz__score {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 8vw, 56px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-accent);
+}

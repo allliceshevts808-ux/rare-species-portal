@@ -1,0 +1,25 @@
+.loader__spinner {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(var(--rgb-white), 0.35);
+  border-top-color: var(--color-white);
+  border-radius: 50%;
+  animation: loader-spin 0.8s linear infinite;
+}
+
+.loader__spinner[hidden] {
+  display: none;
+}
+
+@keyframes loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader__spinner {
+    animation-duration: 3s;
+  }
+}

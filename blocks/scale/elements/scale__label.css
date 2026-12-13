@@ -1,0 +1,5 @@
+.scale__label {
+  grid-area: label;
+  flex: 1;
+  min-width: 0;
+}

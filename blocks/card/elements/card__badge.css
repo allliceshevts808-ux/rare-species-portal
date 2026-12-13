@@ -1,0 +1,10 @@
+.card__badge {
+  align-self: flex-start;
+  padding: var(--space-3) var(--space-10);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  background-color: var(--color-secondary);
+  border-radius: 999px;
+}

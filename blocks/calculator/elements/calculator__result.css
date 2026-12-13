@@ -1,0 +1,6 @@
+.calculator__result {
+  min-width: 0;
+  padding: var(--space-18);
+  background-color: var(--color-bg);
+  border-radius: var(--radius);
+}

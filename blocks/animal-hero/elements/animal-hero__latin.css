@@ -1,0 +1,5 @@
+.animal-hero__latin {
+  margin-top: var(--space-6);
+  font-size: 18px;
+  color: var(--color-muted);
+}

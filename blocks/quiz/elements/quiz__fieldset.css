@@ -1,0 +1,8 @@
+.quiz__fieldset {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}

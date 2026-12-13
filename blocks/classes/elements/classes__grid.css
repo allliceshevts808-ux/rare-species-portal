@@ -1,0 +1,11 @@
+.classes__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap);
+}
+
+@media (min-width: 768px) {
+  .classes__grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

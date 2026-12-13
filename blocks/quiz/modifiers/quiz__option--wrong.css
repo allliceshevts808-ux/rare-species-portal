@@ -1,0 +1,4 @@
+.quiz__option--wrong {
+  background-color: rgba(var(--rgb-cat-cr), 0.08);
+  border-color: var(--cat-cr);
+}

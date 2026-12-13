@@ -1,0 +1,12 @@
+.page-hero__media {
+  display: grid;
+  gap: var(--gap-lg);
+  margin-top: var(--gap-lg);
+}
+
+@media (min-width: 768px) {
+  .page-hero__media {
+    grid-template-columns: 1.3fr 1fr;
+    align-items: start;
+  }
+}

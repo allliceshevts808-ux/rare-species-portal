@@ -1,0 +1,5 @@
+.quiz__summary {
+  display: grid;
+  gap: var(--gap);
+  justify-items: start;
+}

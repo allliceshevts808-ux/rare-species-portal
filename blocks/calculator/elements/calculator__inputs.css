@@ -1,0 +1,5 @@
+.calculator__inputs {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+}

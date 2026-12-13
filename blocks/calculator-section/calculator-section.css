@@ -1,0 +1,4 @@
+.calculator-section {
+  padding-block: var(--section-py);
+  background-color: rgba(var(--rgb-secondary), 0.1);
+}

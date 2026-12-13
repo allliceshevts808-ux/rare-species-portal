@@ -1,0 +1,4 @@
+.page-hero__figure {
+  max-width: 640px;
+  margin: var(--gap-lg) 0 0;
+}

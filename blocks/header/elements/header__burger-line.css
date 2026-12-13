@@ -1,0 +1,6 @@
+.header__burger-line {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--color-primary);
+}

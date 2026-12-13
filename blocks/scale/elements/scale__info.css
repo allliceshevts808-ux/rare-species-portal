@@ -1,0 +1,21 @@
+.scale__info {
+  grid-area: info;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: none;
+  border: 1.5px solid var(--color-primary);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.scale__info:hover,
+.scale__info:focus-visible {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+}

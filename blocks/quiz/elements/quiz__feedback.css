@@ -1,0 +1,10 @@
+.quiz__feedback {
+  padding: var(--space-12) var(--space-14);
+  line-height: 1.5;
+  background-color: var(--color-bg);
+  border-radius: 10px;
+}
+
+.quiz__feedback[hidden] {
+  display: none;
+}

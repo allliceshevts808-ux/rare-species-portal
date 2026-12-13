@@ -1,0 +1,5 @@
+.quiz__progress {
+  margin: 0 0 var(--gap);
+  font-weight: 600;
+  color: var(--color-muted);
+}

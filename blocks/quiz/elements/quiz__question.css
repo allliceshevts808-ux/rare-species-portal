@@ -1,0 +1,12 @@
+.quiz__question {
+  padding: 0;
+  margin-bottom: var(--gap);
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 3vw, 24px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.quiz__question:focus {
+  outline: none;
+}

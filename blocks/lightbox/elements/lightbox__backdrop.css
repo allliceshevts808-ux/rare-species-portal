@@ -1,0 +1,5 @@
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(var(--rgb-ink-deep), 0.88);
+}

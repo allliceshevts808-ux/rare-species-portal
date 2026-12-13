@@ -1,0 +1,19 @@
+.quiz__option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding: var(--space-12) var(--space-14);
+  cursor: pointer;
+  border: 1.5px solid var(--color-border);
+  border-radius: 10px;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.quiz__option:hover {
+  border-color: var(--color-secondary);
+}
+
+.quiz__option:focus-within {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

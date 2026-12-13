@@ -1,0 +1,5 @@
+@media (min-width: 1024px) {
+  .cards__grid--four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

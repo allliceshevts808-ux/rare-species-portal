@@ -1,0 +1,5 @@
+.gallery__count {
+  margin: 0 0 var(--gap);
+  font-size: 14px;
+  color: var(--color-muted);
+}
