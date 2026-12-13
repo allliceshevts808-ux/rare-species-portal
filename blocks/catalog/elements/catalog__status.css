@@ -1,0 +1,4 @@
+.catalog__status {
+  margin-bottom: var(--gap);
+  color: var(--color-muted);
+}

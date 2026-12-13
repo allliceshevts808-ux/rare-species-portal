@@ -1,0 +1,11 @@
+.hero__inner {
+  display: grid;
+  gap: var(--gap-lg);
+}
+
+@media (min-width: 768px) {
+  .hero__inner {
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+  }
+}

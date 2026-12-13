@@ -1,0 +1,12 @@
+.header__burger {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .header__burger {
+    display: none;
+  }
+}

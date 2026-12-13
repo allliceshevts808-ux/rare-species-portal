@@ -1,0 +1,7 @@
+.card__title-link {
+  color: var(--color-primary);
+}
+
+.card__title-link:hover {
+  color: var(--color-primary-alt);
+}

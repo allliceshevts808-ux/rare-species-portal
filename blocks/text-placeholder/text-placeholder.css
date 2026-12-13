@@ -1,0 +1,6 @@
+.text-placeholder {
+  color: var(--color-muted);
+  font-style: italic;
+  padding-left: var(--gap);
+  border-left: 3px solid var(--color-border);
+}

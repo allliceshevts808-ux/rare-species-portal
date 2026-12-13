@@ -1,0 +1,19 @@
+.calculator__control {
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-10) var(--space-12);
+  font: inherit;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.calculator__control:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.calculator__control[aria-invalid="true"] {
+  border-color: var(--cat-cr);
+}

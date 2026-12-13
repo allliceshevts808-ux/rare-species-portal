@@ -1,0 +1,5 @@
+.chart-caption {
+  max-width: 72ch;
+  margin-top: var(--gap);
+  color: var(--color-muted);
+}

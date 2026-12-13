@@ -1,0 +1,5 @@
+.hero {
+  padding-block: var(--section-py-lg);
+  background-image: linear-gradient(160deg, var(--color-primary), var(--color-ink));
+  color: var(--color-bg);
+}

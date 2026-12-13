@@ -1,0 +1,11 @@
+.animal-hero__category {
+  display: inline-block;
+  margin-top: var(--gap);
+  padding: var(--space-4) var(--space-14);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  background-color: var(--color-secondary);
+  border-radius: 999px;
+}

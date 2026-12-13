@@ -1,0 +1,12 @@
+.nav__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .nav__list {
+    flex-direction: row;
+    gap: var(--space-20);
+  }
+}

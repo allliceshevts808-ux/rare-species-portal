@@ -1,0 +1,4 @@
+.hero__title {
+  max-width: 24ch;
+  color: var(--color-white);
+}

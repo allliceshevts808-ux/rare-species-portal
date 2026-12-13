@@ -1,0 +1,8 @@
+.calculator__index {
+  margin: var(--space-4) 0 var(--space-8);
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 8vw, 56px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-accent);
+}

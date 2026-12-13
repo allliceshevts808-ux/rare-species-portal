@@ -1,0 +1,5 @@
+.calculator__error {
+  margin: 0;
+  font-weight: 600;
+  color: var(--cat-cr);
+}

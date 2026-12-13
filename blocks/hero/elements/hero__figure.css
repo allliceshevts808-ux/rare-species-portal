@@ -1,0 +1,11 @@
+.hero__figure {
+  margin: 0;
+}
+
+.hero__figure .photo-credit {
+  color: rgba(var(--rgb-bg), 0.78);
+}
+
+.hero__figure .photo-credit__link {
+  color: var(--color-white);
+}

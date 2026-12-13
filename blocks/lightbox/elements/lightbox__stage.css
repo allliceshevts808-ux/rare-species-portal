@@ -1,0 +1,4 @@
+.lightbox__stage {
+  position: relative;
+  background-color: var(--color-ink-deep);
+}

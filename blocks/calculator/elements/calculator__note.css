@@ -1,0 +1,6 @@
+.calculator__note {
+  margin: var(--space-10) 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-muted);
+}

@@ -1,0 +1,7 @@
+.modal__dot {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-top: var(--space-5);
+  border-radius: 50%;
+}

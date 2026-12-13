@@ -1,0 +1,19 @@
+.card__quick {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: var(--space-8) var(--space-16);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary);
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.card__quick:hover {
+  color: var(--color-primary-alt);
+  border-color: var(--color-accent);
+}

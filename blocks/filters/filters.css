@@ -1,0 +1,9 @@
+.filters {
+  padding-block: var(--section-py);
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}

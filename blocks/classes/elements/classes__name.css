@@ -1,0 +1,5 @@
+.classes__name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+}

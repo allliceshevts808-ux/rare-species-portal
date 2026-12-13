@@ -1,0 +1,8 @@
+.figure__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: rgba(var(--rgb-secondary), 0.15);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}

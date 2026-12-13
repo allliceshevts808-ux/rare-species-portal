@@ -1,0 +1,4 @@
+.quiz__option--correct {
+  background-color: rgba(var(--rgb-primary-alt), 0.1);
+  border-color: var(--color-primary-alt);
+}

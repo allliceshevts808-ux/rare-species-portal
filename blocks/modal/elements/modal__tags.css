@@ -1,0 +1,6 @@
+.modal__tags {
+  display: flex;
+  align-items: center;
+  gap: var(--space-10);
+  margin-top: var(--gap);
+}

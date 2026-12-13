@@ -1,0 +1,7 @@
+.catalog__empty {
+  padding: var(--gap-lg);
+  text-align: center;
+  color: var(--color-muted);
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+}

@@ -1,0 +1,84 @@
+:root {
+  /* Палитра (основной набор) */
+  --color-primary: #243e36;
+  --color-secondary: #7ca982;
+  --color-accent: #e4572e;
+  --color-bg: #f6f4ee;
+
+  /* Палитра (дополнительный набор) */
+  --color-primary-alt: #2f5d3a;
+  --color-secondary-alt: #8c6a43;
+  --color-accent-alt: #a8d5e2;
+  --color-bg-alt: #f6f3ea;
+
+  /* Производные */
+  --color-white: #ffffff;
+  --color-surface: var(--color-white);
+  --color-text: var(--color-primary);
+  --color-muted: #5c6b5f;
+  --color-border: #e2e0d6;
+
+  /* Тёмные тона и состояния */
+  --color-ink: #16261f;
+  --color-ink-deep: #10201a;
+  --color-accent-dark: #c8451f;
+  --color-secondary-dark: #6a9472;
+
+  /* RGB-тройки палитры: для полупрозрачных оттенков вида rgba(var(--rgb-primary), 0.1) */
+  --rgb-primary: 36, 62, 54;
+  --rgb-primary-alt: 47, 93, 58;
+  --rgb-secondary: 124, 169, 130;
+  --rgb-accent: 228, 87, 46;
+  --rgb-bg: 246, 244, 238;
+  --rgb-white: 255, 255, 255;
+  --rgb-black: 0, 0, 0;
+  --rgb-cat-cr: 179, 38, 30;
+  --rgb-ink: 20, 35, 30;
+  --rgb-ink-deep: 15, 25, 21;
+
+  /* Категории МСОП */
+  --cat-ex: #1a1a1a;
+  --cat-ew: #542344;
+  --cat-cr: #b3261e;
+  --cat-en: #e4572e;
+  --cat-vu: #d9a441;
+  --cat-nt: #7ca982;
+  --cat-lc: #4f7a5b;
+  --cat-dd: #9aa0a6;
+
+  /* Шрифты */
+  --font-heading: "Lora", "Merriweather", Georgia, serif;
+  --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
+
+  /* Шкала отступов: число в названии равно значению в пикселях */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-5: 5px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-20: 20px;
+  --space-22: 22px;
+  --space-24: 24px;
+  --space-26: 26px;
+  --space-32: 32px;
+
+  /* Раскладка */
+  --container: 1200px;
+  --gap: var(--space-16);
+  --gap-lg: var(--space-32);
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(var(--rgb-primary), 0.08);
+  --transition: 0.25s ease;
+  --section-py: clamp(32px, 6vw, 72px);
+  --section-py-lg: clamp(48px, 9vw, 112px);
+
+  /* Точки перелома (mobile-first) */
+  --bp-tablet: 768px;
+  --bp-desktop: 1280px;
+}

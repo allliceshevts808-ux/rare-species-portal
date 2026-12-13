@@ -1,0 +1,5 @@
+.modal__facts {
+  display: grid;
+  gap: var(--space-12);
+  margin: var(--gap) 0 var(--gap-lg);
+}

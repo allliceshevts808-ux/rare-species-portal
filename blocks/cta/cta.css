@@ -1,0 +1,13 @@
+.cta {
+  padding-block: var(--section-py);
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.cta .section-title {
+  color: var(--color-white);
+}
+
+.cta p {
+  margin-bottom: 0;
+}

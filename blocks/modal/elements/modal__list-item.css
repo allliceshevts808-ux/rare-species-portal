@@ -1,0 +1,6 @@
+.modal__list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-12);
+  line-height: 1.5;
+}

@@ -1,0 +1,13 @@
+.section-title {
+  margin-bottom: var(--gap-lg);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: var(--space-12);
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}

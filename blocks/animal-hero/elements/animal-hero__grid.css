@@ -1,0 +1,11 @@
+.animal-hero__grid {
+  display: grid;
+  gap: var(--gap-lg);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .animal-hero__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

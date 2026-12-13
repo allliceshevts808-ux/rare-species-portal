@@ -1,0 +1,4 @@
+.animal-note {
+  padding-block: var(--section-py);
+  background-color: rgba(var(--rgb-accent), 0.06);
+}

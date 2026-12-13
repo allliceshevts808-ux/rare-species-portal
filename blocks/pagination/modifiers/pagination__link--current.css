@@ -1,0 +1,5 @@
+.pagination__link--current {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}

@@ -1,0 +1,9 @@
+.modal__link {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.modal__link:hover {
+  color: var(--color-accent);
+}

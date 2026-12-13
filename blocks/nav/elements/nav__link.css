@@ -1,0 +1,7 @@
+.nav__link {
+  color: var(--color-primary);
+}
+
+.nav__link:hover {
+  color: var(--color-primary-alt);
+}

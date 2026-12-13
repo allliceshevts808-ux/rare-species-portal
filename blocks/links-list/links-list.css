@@ -1,0 +1,16 @@
+.links-list {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.links-list li {
+  position: relative;
+  padding-left: var(--space-22);
+}
+
+.links-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+}

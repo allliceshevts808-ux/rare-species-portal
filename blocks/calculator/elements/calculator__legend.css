@@ -1,0 +1,5 @@
+.calculator__legend {
+  margin-bottom: var(--space-8);
+  padding: 0;
+  font-weight: 700;
+}

@@ -1,0 +1,11 @@
+.modal__dialog {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: var(--gap-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: 0 24px 60px rgba(var(--rgb-ink), 0.35);
+}

@@ -1,0 +1,7 @@
+.button--active {
+  background-color: var(--color-secondary);
+}
+
+.button--active:hover {
+  background-color: var(--color-secondary-dark);
+}

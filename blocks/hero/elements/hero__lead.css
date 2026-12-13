@@ -1,0 +1,6 @@
+.hero__lead {
+  max-width: 62ch;
+  margin-top: var(--gap);
+  font-size: clamp(16px, 2vw, 19px);
+  color: rgba(var(--rgb-bg), 0.85);
+}

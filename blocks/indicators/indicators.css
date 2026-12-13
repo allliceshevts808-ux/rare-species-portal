@@ -1,0 +1,19 @@
+.indicators {
+  padding-block: var(--section-py);
+}
+
+.indicator {
+  padding: var(--space-20) var(--space-22);
+  font-weight: 600;
+  background-color: var(--color-surface);
+  border-left: 6px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.indicator strong {
+  display: block;
+  margin-top: var(--space-6);
+  font-family: var(--font-heading);
+  font-size: 28px;
+}
