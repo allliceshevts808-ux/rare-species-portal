@@ -1,0 +1,19 @@
+# Служебные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Служебные артефакты публикации страниц
+.trae-html-share-packages/
+
+# Логи и временные файлы
+*.log
+*.tmp
+node_modules/
+
+# Исходный датасет МСОП слишком большой для репозитория (шаги подготовки — в README и scripts/)
+*.csv
+!data/*.csv
+!scripts/species_curated.csv
