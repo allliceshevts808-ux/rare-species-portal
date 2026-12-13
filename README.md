@@ -83,7 +83,7 @@
 - Node-скрипт: [`scripts/prepare-data.js`](scripts/prepare-data.js) —
   `node scripts/prepare-data.js <путь-к-исходному.csv>`.
 - Ноутбук Google Colab: [`notebooks/prepare-data.ipynb`](notebooks/prepare-data.ipynb).
-  Открыть в Colab: _(ссылка будет добавлена на этапе публикации)_.
+  Открыть в Colab: https://colab.research.google.com/drive/1gS1szj_fx1D1wumaawHmYxPsllcePpHL?authuser=4&hl=ru#scrollTo=1ISkNEWT6uW0
 
 Оба варианта выполняют одно и то же:
 
@@ -103,15 +103,6 @@
 [`scripts/fetch-photos.js`](scripts/fetch-photos.js) (поиск и загрузка с Wikimedia Commons)
 и [`scripts/convert-images.js`](scripts/convert-images.js) (конвертация в WebP через `sharp`).
 
-## Запуск локально
-
-Сайт — статика, но данные загружаются через `fetch()`, поэтому нужен http-сервер:
-
-```bash
-npx serve .          # или: python -m http.server 5500
-```
-
-Затем открыть <http://localhost:3000> (или <http://localhost:5500>).
 
 ## Скриншоты
 
@@ -128,7 +119,7 @@ _(скриншоты добавляются автором проекта)_
 
 ## Публикация
 
-- GitHub Pages: _(ссылка будет добавлена на этапе публикации)_
+- GitHub Pages: https://allliceshevts808-ux.github.io/rare-species-portal/
 - Тег версии: `v1.0`
 
 ## Лицензия
