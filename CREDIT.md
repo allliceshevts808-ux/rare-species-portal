@@ -1,10 +1,10 @@
-# вторство и лицензии
+# Авторство и лицензии
 
-## отографии видов
+## Фотографии видов
 
-отографии используются на условиях лицензий, указанных в таблице. ригиналы доступны по ссылкам из колонки «сточник».
+Фотографии используются на условиях лицензий, указанных в таблице. ригиналы доступны по ссылкам из колонки «сточник».
 
-| ид | втор | ицензия | сточник |
+| Вид | Автор | Лицензия | Источник |
 | --- | --- | --- | --- |
 | Австралийский рогозуб | Aaron Gustafson | CC BY-SA 2.0 | [источник](https://commons.wikimedia.org/wiki/File:Australian_Lungfish_(albino).jpg) |
 | Азиатская арована | Cheng-en Cheng | CC BY-SA 2.0 | [источник](https://commons.wikimedia.org/wiki/File:Scleropages_formosus_at_Taipei_Zoo_2007-07-11.jpg) |
@@ -62,11 +62,11 @@
 | Черноухая мантелла | TimVickers | Public domain | [источник](https://commons.wikimedia.org/wiki/File:Mantella_milotympanum.jpg) |
 | Японский журавль | Tzuhsun Hsu from Taipei, Taiwan | CC BY-SA 2.0 | [источник](https://commons.wikimedia.org/wiki/File:Grus_japonensis_Kushiro_1.jpg) |
 
-## анные
+## Данные
 
-- расный список С (IUCN Red List), набор threatened-species на datahub.io, снимок 2024-11-03.
+- Красный список С (IUCN Red List), набор threatened-species на datahub.io, снимок 2024-11-03.
 
-## иблиотеки и шрифты
+## Библиотеки и шрифты
 
 - Chart.js 4.4.1, лицензия MIT.
 - AOS 2.3.1, лицензия MIT.
