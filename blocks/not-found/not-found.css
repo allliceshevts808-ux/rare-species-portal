@@ -1,0 +1,15 @@
+.not-found {
+  padding-block: var(--section-py-lg);
+  text-align: center;
+}
+
+.not-found__code {
+  margin: 0;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.not-found__text {
+  margin-block: 1rem 2rem;
+}
