@@ -255,3 +255,6 @@
 @import "../blocks/glossary/glossary.css";
 @import "../blocks/glossary-section/glossary-section.css";
 @import "../blocks/credits-section/credits-section.css";
+
+/* Страница 404 */
+@import "../blocks/not-found/not-found.css";
