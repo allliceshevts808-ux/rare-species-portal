@@ -61,3 +61,13 @@
 | Фернандинская гигантская черепаха | John Van Denburgh | Public domain | [источник](https://commons.wikimedia.org/wiki/File:Chelonoidis_nigra_phantastica.jpg) |
 | Черноухая мантелла | TimVickers | Public domain | [источник](https://commons.wikimedia.org/wiki/File:Mantella_milotympanum.jpg) |
 | Японский журавль | Tzuhsun Hsu from Taipei, Taiwan | CC BY-SA 2.0 | [источник](https://commons.wikimedia.org/wiki/File:Grus_japonensis_Kushiro_1.jpg) |
+
+## анные
+
+- расный список С (IUCN Red List), набор threatened-species на datahub.io, снимок 2024-11-03.
+
+## иблиотеки и шрифты
+
+- Chart.js 4.4.1, лицензия MIT.
+- AOS 2.3.1, лицензия MIT.
+- Шрифты Lora и Open Sans из Google Fonts, открытые лицензии.
