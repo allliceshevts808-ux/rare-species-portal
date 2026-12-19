@@ -258,3 +258,7 @@
 
 /* Страница 404 */
 @import "../blocks/not-found/not-found.css";
+
+/* кнопка наверх */
+@import "../blocks/back-to-top/back-to-top.css";
+@import "../blocks/back-to-top/modifiers/back-to-top--visible.css";
