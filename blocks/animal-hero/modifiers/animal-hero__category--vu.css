@@ -1,3 +1,4 @@
 .animal-hero__category--vu {
   background-color: var(--cat-vu);
+  color: var(--color-ink-deep);
 }

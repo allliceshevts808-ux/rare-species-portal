@@ -1,3 +1,4 @@
 .animal-hero__category--en {
   background-color: var(--cat-en);
+  color: var(--color-ink-deep);
 }
