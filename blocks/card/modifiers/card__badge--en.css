@@ -1,3 +1,4 @@
 .card__badge--en {
   background-color: var(--cat-en);
+  color: var(--color-ink-deep);
 }
