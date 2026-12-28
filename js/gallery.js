@@ -128,8 +128,8 @@
       '<figure class="lightbox__figure">' +
       '<div class="lightbox__stage">' +
       '<img class="lightbox__img" alt="">' +
-      '<button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Предыдущее фото" data-lightbox-step="-1">‹</button>' +
-      '<button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Следующее фото" data-lightbox-step="1">›</button>' +
+      '<button class="lightbox__nav lightbox__nav_dir_prev" type="button" aria-label="Предыдущее фото" data-lightbox-step="-1">‹</button>' +
+      '<button class="lightbox__nav lightbox__nav_dir_next" type="button" aria-label="Следующее фото" data-lightbox-step="1">›</button>' +
       '</div>' +
       '<figcaption class="lightbox__caption">' +
       '<h3 class="lightbox__title" id="lightbox-title"></h3>' +
@@ -204,13 +204,13 @@
     ensureBox();
     show(index);
     box.hidden = false;
-    document.body.classList.add('modal-open');
+    document.body.classList.add('root_locked');
     box.querySelector('.lightbox__close').focus();
   }
 
   function close() {
     box.hidden = true;
-    document.body.classList.remove('modal-open');
+    document.body.classList.remove('root_locked');
     if (opener && opener.focus) {
       opener.focus();
     }

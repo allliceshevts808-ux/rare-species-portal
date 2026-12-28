@@ -13,7 +13,7 @@
 
   // кнопка видна только после прокрутки вниз
   function update() {
-    button.classList.toggle('back-to-top--visible', window.scrollY > SHOW_AFTER);
+    button.classList.toggle('back-to-top_visible', window.scrollY > SHOW_AFTER);
   }
 
   window.addEventListener('scroll', update, { passive: true });

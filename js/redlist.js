@@ -134,7 +134,7 @@ window.RedList = (function () {
   function showLoader() {
     pendingRequests += 1;
     var el = ensureLoader();
-    el.classList.remove('loader--error');
+    el.classList.remove('loader_error');
     el.setAttribute('role', 'status');
     el.querySelector('.loader__text').textContent = 'Загрузка данных…';
     el.querySelector('.loader__spinner').hidden = false;
@@ -145,13 +145,13 @@ window.RedList = (function () {
     pendingRequests = Math.max(0, pendingRequests - 1);
     var el = ensureLoader();
     if (failed) {
-      el.classList.add('loader--error');
+      el.classList.add('loader_error');
       el.setAttribute('role', 'alert');
       el.querySelector('.loader__spinner').hidden = true;
       el.querySelector('.loader__text').textContent =
         'Не удалось загрузить данные. Проверьте соединение и обновите страницу.';
       el.hidden = false;
-    } else if (pendingRequests === 0 && !el.classList.contains('loader--error')) {
+    } else if (pendingRequests === 0 && !el.classList.contains('loader_error')) {
       el.hidden = true;
     }
   }
@@ -261,7 +261,7 @@ window.RedList = (function () {
     if (options && options.licenseModal) {
       wrap.appendChild(document.createTextNode(' · '));
       var more = document.createElement('button');
-      more.className = 'button button--link photo-credit__more';
+      more.className = 'button button_view_link photo-credit__more';
       more.type = 'button';
       more.textContent = 'о лицензии';
       more.addEventListener('click', function () {
@@ -352,7 +352,7 @@ window.RedList = (function () {
     }
 
     var badge = document.createElement('span');
-    badge.className = 'card__badge card__badge--' + lower(species.category);
+    badge.className = 'card__badge card__badge_code_' + lower(species.category);
     badge.textContent = species.category;
     card.appendChild(badge);
 
@@ -458,7 +458,7 @@ window.RedList = (function () {
       lastFocused = document.activeElement;
     }
     instance.removeAttribute('hidden');
-    document.body.classList.add('modal-open');
+    document.body.classList.add('root_locked');
     var closeButton = instance.querySelector('.modal__close');
     if (closeButton) {
       closeButton.focus();
@@ -470,7 +470,7 @@ window.RedList = (function () {
       return;
     }
     modal.setAttribute('hidden', '');
-    document.body.classList.remove('modal-open');
+    document.body.classList.remove('root_locked');
     if (lastFocused && lastFocused.focus) {
       lastFocused.focus();
     }
@@ -487,7 +487,7 @@ window.RedList = (function () {
       : 'нет данных';
     var html =
       '<img class="modal__photo" src="' + escapeHtml(species.photo.file) + '"' + srcsetAttrs(species.photo) + ' alt="' + escapeHtml(species.photo.alt || species.ru_name) + '">' +
-      '<p class="modal__tags"><span class="card__badge card__badge--' + lower(species.category) + '">' + escapeHtml(species.category) + '</span>' +
+      '<p class="modal__tags"><span class="card__badge card__badge_code_' + lower(species.category) + '">' + escapeHtml(species.category) + '</span>' +
       '<span class="modal__category">' + escapeHtml(info.ru) + '</span></p>' +
       '<h2 class="modal__title" id="modal-title">' + escapeHtml(species.ru_name) + '</h2>' +
       '<p class="modal__latin"><i class="latin" lang="la">' + escapeHtml(species.scientific_name) + '</i></p>' +
@@ -516,18 +516,18 @@ window.RedList = (function () {
     if (key) {
       var d = CATEGORY_DETAILS[key];
       html =
-        '<p class="modal__tags"><span class="card__badge card__badge--' + key.toLowerCase() + '">' + key + '</span>' +
+        '<p class="modal__tags"><span class="card__badge card__badge_code_' + key.toLowerCase() + '">' + key + '</span>' +
         '<span class="modal__category">' + escapeHtml(d.en) + '</span></p>' +
         '<h2 class="modal__title" id="modal-title">' + escapeHtml(d.ru) + '</h2>' +
         '<p class="modal__text">' + escapeHtml(d.text) + '</p>' +
         ((key === 'CR' || key === 'EN' || key === 'VU')
           ? '<p class="modal__text">' + escapeHtml(CRITERIA_TEXT) + '</p>'
           : '') +
-        '<p class="modal__text"><button class="button button--link" type="button" data-open-category>Показать все категории</button></p>';
+        '<p class="modal__text"><button class="button button_view_link" type="button" data-open-category>Показать все категории</button></p>';
     } else {
       var items = Object.keys(CATEGORY_ORDER).map(function (c) {
         var info = CATEGORY_DETAILS[c];
-        return '<li class="modal__list-item"><span class="card__badge card__badge--' + c.toLowerCase() + '">' + c + '</span>' +
+        return '<li class="modal__list-item"><span class="card__badge card__badge_code_' + c.toLowerCase() + '">' + c + '</span>' +
           '<span><strong>' + escapeHtml(info.ru) + '.</strong> ' + escapeHtml(info.short) + '</span></li>';
       }).join('');
       html =

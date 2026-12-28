@@ -1,0 +1,3 @@
+.quiz__feedback_state_wrong {
+  border-left: 4px solid var(--cat-cr);
+}

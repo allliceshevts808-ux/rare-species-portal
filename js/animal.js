@@ -54,7 +54,7 @@
     }
     if (categoryEl) {
       categoryEl.textContent = species.category + ' — ' + RedList.categoryInfo(species.category).ru;
-      categoryEl.className = 'animal-hero__category animal-hero__category--' + species.category.toLowerCase();
+      categoryEl.className = 'animal-hero__category animal-hero__category_code_' + species.category.toLowerCase();
     }
     if (categoryHelp) {
       categoryHelp.setAttribute('data-open-category', species.category);
@@ -87,7 +87,7 @@
     dd.textContent = value;
     if (helpAttr) {
       var help = document.createElement('button');
-      help.className = 'button button--link facts__help';
+      help.className = 'button button_view_link facts__help';
       help.type = 'button';
       help.textContent = 'Что это значит?';
       help.setAttribute(helpAttr.name, helpAttr.value);
@@ -137,7 +137,7 @@
     var active = RedList.isFavorite(species.id);
     favoriteBtn.textContent = active ? '\u2713 В избранном' : 'В избранное';
     favoriteBtn.setAttribute('aria-pressed', String(active));
-    favoriteBtn.classList.toggle('button--active', active);
+    favoriteBtn.classList.toggle('button_active', active);
   }
 
   function setupFavorite(species) {
