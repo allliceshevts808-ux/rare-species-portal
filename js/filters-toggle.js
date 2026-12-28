@@ -13,7 +13,7 @@
 
   var label = toggle.querySelector('[data-filters-toggle-text]');
   var badge = toggle.querySelector('[data-filters-count]');
-  var COLLAPSED = 'filters__panel--collapsed';
+  var COLLAPSED = 'filters__panel_collapsed';
 
   function setOpen(open) {
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');

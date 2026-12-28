@@ -253,15 +253,15 @@
         var mark = label.querySelector('.quiz__mark');
         input.disabled = true;
         if (input.value === question.correct) {
-          label.classList.add('quiz__option--correct');
+          label.classList.add('quiz__option_state_correct');
           mark.textContent = '✓ верно';
         } else if (input === checked) {
-          label.classList.add('quiz__option--wrong');
+          label.classList.add('quiz__option_state_wrong');
           mark.textContent = '✗ неверно';
         }
       });
       feedback.hidden = false;
-      feedback.className = 'quiz__feedback quiz__feedback--' + (right ? 'correct' : 'wrong');
+      feedback.className = 'quiz__feedback quiz__feedback_state_' + (right ? 'correct' : 'wrong');
       feedback.textContent = (right ? 'Верно. ' : 'Неверно. ') + question.explanation;
       progress.textContent = 'Вопрос ' + (state.index + 1) + ' из ' + state.questions.length +
         ' · правильных ответов: ' + state.score;

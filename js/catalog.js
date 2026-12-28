@@ -242,7 +242,7 @@
         link.href = '#';
         link.textContent = String(pageNumber);
         if (pageNumber === state.page) {
-          link.classList.add('pagination__link--current');
+          link.classList.add('pagination__link_current');
           link.setAttribute('aria-current', 'page');
         }
         link.addEventListener('click', function (event) {

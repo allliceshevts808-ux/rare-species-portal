@@ -24,7 +24,7 @@ p {
   margin-bottom: 1em;
 }
 
-/* Научные названия видов: курсив + атрибут lang="la" в разметке */
-.latin {
-  font-style: italic;
+/* normalize.css задаёт h1 свои отступы, возвращаем нулевые */
+h1 {
+  margin: 0;
 }

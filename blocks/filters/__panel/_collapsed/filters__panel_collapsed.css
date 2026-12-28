@@ -1,0 +1,9 @@
+.filters__panel_collapsed {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .filters__panel_collapsed {
+    display: grid;
+  }
+}

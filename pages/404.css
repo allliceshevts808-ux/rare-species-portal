@@ -1,0 +1,18 @@
+/* Вендорные файлы */
+@import url(../vendor/normalize.css);
+
+/* Глобальные стили */
+@import url(../css/base/variables.css);
+@import url(../css/base/reset.css);
+@import url(../css/base/typography.css);
+
+/* Блоки */
+@import url(../blocks/container/container.css);
+@import url(../blocks/button/button.css);
+@import url(../blocks/link/link.css);
+@import url(../blocks/not-found/not-found.css);
+@import url(../blocks/root/root.css);
+
+/* Элементы */
+
+/* Модификаторы */

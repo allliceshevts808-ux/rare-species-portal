@@ -10,7 +10,7 @@
 
   if (toggle && menu) {
     toggle.addEventListener('click', function () {
-      var isOpen = menu.classList.toggle('nav--open');
+      var isOpen = menu.classList.toggle('nav_open');
       toggle.setAttribute('aria-expanded', String(isOpen));
     });
   }

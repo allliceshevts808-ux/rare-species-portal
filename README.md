@@ -17,7 +17,7 @@
 ## Стек
 
 - Чистый статический сайт: HTML5, CSS3, JavaScript (без сборщиков и фреймворков).
-- Стили — Nested БЭМ, общий `css/style.css` подключает файлы блоков через `@import`.
+- Стили — БЭМ, файловая структура Nested; у каждой страницы свой файл в `pages/` с `@import`.
 - Данные — статические JSON в папке `data/`, загружаются через `fetch()`.
 - Chart.js (диаграммы), AOS (плавное появление блоков).
 - Публикация — GitHub Pages, все пути относительные.
@@ -33,9 +33,10 @@
 ├─ trends.html         тенденции численности
 ├─ help.html           как помочь
 ├─ about.html          о данных
-├─ blocks/             блоки по Nested БЭМ: block/elements/, block/modifiers/
+├─ blocks/             блоки: block/__element/, _key/ для модификаторов
+├─ pages/              CSS-файл каждой страницы
+├─ vendor/             сторонние стили (normalize.css)
 ├─ css/
-│  ├─ style.css        точка входа, @import блоков из ../blocks/
 │  └─ base/            переменные (цвета, шкала отступов), сброс, типографика
 ├─ js/                 скрипты страниц
 ├─ data/               species.json, categories.json, trends.json

@@ -30,7 +30,7 @@
         return;
       }
       var li = document.createElement('li');
-      li.className = 'scale__item scale__item--' + item.code.toLowerCase();
+      li.className = 'scale__item scale__item_code_' + item.code.toLowerCase();
 
       var code = document.createElement('span');
       code.className = 'scale__code';
